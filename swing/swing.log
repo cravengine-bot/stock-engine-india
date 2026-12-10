@@ -1,467 +1,467 @@
-NEWF_all_days {'trades': 2500, 'per_year': 252.7, 'win_rate': 47.0, 'avg_net_pct': 0.099, 'avg_R': 0.001, 'profit_factor': 1.04, 'cagr_pct': 1.0, 'max_dd_pct': -50.4, 'sharpe': 0.11, 'pos_quarters_pct': 49.0}
-NEWF_regime {'trades': 1734, 'per_year': 175.4, 'win_rate': 47.1, 'avg_net_pct': 0.15, 'avg_R': 0.003, 'profit_factor': 1.06, 'cagr_pct': 1.79, 'max_dd_pct': -32.1, 'sharpe': 0.2, 'pos_quarters_pct': 44.0}
+NEWF_all_days {'trades': 2503, 'per_year': 252.9, 'win_rate': 47.4, 'avg_net_pct': 0.167, 'avg_R': 0.01, 'profit_factor': 1.06, 'cagr_pct': 2.72, 'max_dd_pct': -49.4, 'sharpe': 0.25, 'pos_quarters_pct': 51.0}
+NEWF_regime {'trades': 1733, 'per_year': 175.2, 'win_rate': 47.1, 'avg_net_pct': 0.122, 'avg_R': -0.003, 'profit_factor': 1.05, 'cagr_pct': 1.31, 'max_dd_pct': -32.6, 'sharpe': 0.16, 'pos_quarters_pct': 41.0}
 NEWM trained to 2017-01-01 32803
 NEWM trained to 2017-04-01 35644
 NEWM trained to 2017-07-01 38709
 NEWM trained to 2017-10-01 42015
-NEWM trained to 2018-01-01 45722
-NEWM trained to 2018-04-01 49655
-NEWM trained to 2018-07-01 53506
-NEWM trained to 2018-10-01 56902
-NEWM trained to 2019-01-01 60409
-NEWM trained to 2019-04-01 63554
-NEWM trained to 2019-07-01 67327
-NEWM trained to 2019-10-01 70533
-NEWM trained to 2020-01-01 74287
-NEWM trained to 2020-04-01 77735
-NEWM trained to 2020-07-01 81379
-NEWM trained to 2020-10-01 85661
-NEWM trained to 2021-01-01 89325
-NEWM trained to 2021-04-01 94194
-NEWM trained to 2021-07-01 99448
-NEWM trained to 2021-10-01 105048
-NEWM trained to 2022-01-01 110923
-NEWM trained to 2022-04-01 116167
-NEWM trained to 2022-07-01 121975
-NEWM trained to 2022-10-01 127220
-NEWM trained to 2023-01-01 133288
-NEWM trained to 2023-04-01 139582
-NEWM trained to 2023-07-01 145382
-NEWM trained to 2023-10-01 153008
-NEWM trained to 2024-01-01 159927
-NEWM trained to 2024-04-01 168105
-NEWM trained to 2024-07-01 175554
-NEWM trained to 2024-10-01 184749
-NEWM trained to 2025-01-01 193082
-NEWM trained to 2025-04-01 201007
-NEWM trained to 2025-07-01 209934
-NEWM trained to 2025-10-01 219066
-NEWM trained to 2026-01-01 228041
-NEWM trained to 2026-04-01 236555
-NEWM trained to 2026-07-01 244861
-NEWM trained to 2026-10-01 254500
-NEWM_all_days {'trades': 2838, 'per_year': 286.5, 'win_rate': 49.4, 'avg_net_pct': 0.404, 'avg_R': 0.029, 'profit_factor': 1.15, 'cagr_pct': 8.9, 'max_dd_pct': -48.2, 'sharpe': 0.59, 'pos_quarters_pct': 62.0}
-NEWM_regime {'trades': 1941, 'per_year': 196.3, 'win_rate': 46.8, 'avg_net_pct': 0.158, 'avg_R': 0.009, 'profit_factor': 1.06, 'cagr_pct': 1.77, 'max_dd_pct': -38.0, 'sharpe': 0.19, 'pos_quarters_pct': 41.0}
-BLEND_regime {'trades': 1964, 'per_year': 198.7, 'win_rate': 47.7, 'avg_net_pct': 0.095, 'avg_R': -0.009, 'profit_factor': 1.04, 'cagr_pct': nan, 'max_dd_pct': -34.1, 'sharpe': 0.09, 'pos_quarters_pct': 46.0}
-OLD trained to 2017-01-01 74928 thr 0.749
-OLD trained to 2017-04-01 79970 thr 0.747
-OLD trained to 2017-07-01 85023 thr 0.737
+NEWM trained to 2018-01-01 45719
+NEWM trained to 2018-04-01 49651
+NEWM trained to 2018-07-01 53502
+NEWM trained to 2018-10-01 56898
+NEWM trained to 2019-01-01 60405
+NEWM trained to 2019-04-01 63550
+NEWM trained to 2019-07-01 67323
+NEWM trained to 2019-10-01 70529
+NEWM trained to 2020-01-01 74283
+NEWM trained to 2020-04-01 77731
+NEWM trained to 2020-07-01 81375
+NEWM trained to 2020-10-01 85657
+NEWM trained to 2021-01-01 89321
+NEWM trained to 2021-04-01 94190
+NEWM trained to 2021-07-01 99444
+NEWM trained to 2021-10-01 105040
+NEWM trained to 2022-01-01 110915
+NEWM trained to 2022-04-01 116159
+NEWM trained to 2022-07-01 121953
+NEWM trained to 2022-10-01 127178
+NEWM trained to 2023-01-01 133225
+NEWM trained to 2023-04-01 139502
+NEWM trained to 2023-07-01 145289
+NEWM trained to 2023-10-01 152893
+NEWM trained to 2024-01-01 159793
+NEWM trained to 2024-04-01 167950
+NEWM trained to 2024-07-01 175380
+NEWM trained to 2024-10-01 184553
+NEWM trained to 2025-01-01 192866
+NEWM trained to 2025-04-01 200772
+NEWM trained to 2025-07-01 209678
+NEWM trained to 2025-10-01 218789
+NEWM trained to 2026-01-01 227743
+NEWM trained to 2026-04-01 236236
+NEWM trained to 2026-07-01 244523
+NEWM trained to 2026-10-01 254140
+NEWM_all_days {'trades': 2828, 'per_year': 285.5, 'win_rate': 49.6, 'avg_net_pct': 0.4, 'avg_R': 0.029, 'profit_factor': 1.15, 'cagr_pct': 8.99, 'max_dd_pct': -50.8, 'sharpe': 0.62, 'pos_quarters_pct': 54.0}
+NEWM_regime {'trades': 1953, 'per_year': 197.5, 'win_rate': 46.4, 'avg_net_pct': 0.081, 'avg_R': -0.002, 'profit_factor': 1.03, 'cagr_pct': 0.43, 'max_dd_pct': -34.9, 'sharpe': 0.07, 'pos_quarters_pct': 44.0}
+BLEND_regime {'trades': 1964, 'per_year': 198.6, 'win_rate': 46.5, 'avg_net_pct': 0.06, 'avg_R': -0.007, 'profit_factor': 1.02, 'cagr_pct': 0.01, 'max_dd_pct': -40.6, 'sharpe': 0.03, 'pos_quarters_pct': 38.0}
+OLD trained to 2017-01-01 74928 thr 0.748
+OLD trained to 2017-04-01 79970 thr 0.745
+OLD trained to 2017-07-01 85023 thr 0.738
 OLD trained to 2017-10-01 90252 thr 0.698
-OLD trained to 2018-01-01 95452 thr 0.7
+OLD trained to 2018-01-01 95452 thr 0.696
 OLD trained to 2018-04-01 100552 thr 0.684
-OLD trained to 2018-07-01 106037 thr 0.672
+OLD trained to 2018-07-01 106037 thr 0.671
 OLD trained to 2018-10-01 111352 thr 0.673
-OLD trained to 2019-01-01 116720 thr 0.74
-OLD trained to 2019-04-01 122000 thr 0.739
+OLD trained to 2019-01-01 116720 thr 0.739
+OLD trained to 2019-04-01 122000 thr 0.742
 OLD trained to 2019-07-01 127310 thr 0.75
-OLD trained to 2019-10-01 132828 thr 0.748
-OLD trained to 2020-01-01 138257 thr 0.748
+OLD trained to 2019-10-01 132828 thr 0.747
+OLD trained to 2020-01-01 138257 thr 0.746
 OLD trained to 2020-04-01 143864 thr 0.7
-OLD trained to 2020-07-01 149157 thr 0.83
-OLD trained to 2020-10-01 155107 thr 0.829
-OLD trained to 2021-01-01 160878 thr 0.824
-OLD trained to 2021-04-01 166513 thr 0.819
-OLD trained to 2021-07-01 172186 thr 0.817
-OLD trained to 2021-10-01 178074 thr 0.75
-OLD trained to 2022-01-01 183996 thr 0.742
-OLD trained to 2022-04-01 189730 thr 0.733
-OLD trained to 2022-07-01 195558 thr 0.728
-OLD trained to 2022-10-01 201480 thr 0.731
-OLD trained to 2023-01-01 207308 thr 0.726
+OLD trained to 2020-07-01 149157 thr 0.831
+OLD trained to 2020-10-01 155107 thr 0.831
+OLD trained to 2021-01-01 160878 thr 0.825
+OLD trained to 2021-04-01 166513 thr 0.831
+OLD trained to 2021-07-01 172186 thr 0.812
+OLD trained to 2021-10-01 178074 thr 0.753
+OLD trained to 2022-01-01 183996 thr 0.743
+OLD trained to 2022-04-01 189730 thr 0.731
+OLD trained to 2022-07-01 195558 thr 0.725
+OLD trained to 2022-10-01 201480 thr 0.734
+OLD trained to 2023-01-01 207308 thr 0.728
 OLD trained to 2023-04-01 213136 thr 0.729
-OLD trained to 2023-07-01 218776 thr 0.7
-OLD trained to 2023-10-01 224708 thr 0.645
-OLD trained to 2024-01-01 230408 thr 0.651
+OLD trained to 2023-07-01 218776 thr 0.701
+OLD trained to 2023-10-01 224708 thr 0.646
+OLD trained to 2024-01-01 230408 thr 0.653
 OLD trained to 2024-04-01 236108 thr 0.652
-OLD trained to 2024-07-01 241808 thr 0.655
-OLD trained to 2024-10-01 247888 thr 0.66
+OLD trained to 2024-07-01 241808 thr 0.659
+OLD trained to 2024-10-01 247888 thr 0.662
 OLD trained to 2025-01-01 253807 thr 0.655
-OLD trained to 2025-04-01 259759 thr 0.646
-OLD trained to 2025-07-01 265615 thr 0.678
-OLD trained to 2025-10-01 271812 thr 0.665
-OLD trained to 2026-01-01 277826 thr 0.663
-OLD trained to 2026-04-01 283644 thr 0.669
-OLD trained to 2026-07-01 289464 thr 0.697
-OLD trained to 2026-10-01 295769 thr 0.694
-OLD_replica {'trades': 422, 'per_year': 48.3, 'win_rate': 62.3, 'avg_net_pct': -0.029, 'avg_R': -0.004, 'profit_factor': 0.99, 'cagr_pct': -0.33, 'max_dd_pct': -27.4, 'sharpe': -0.02, 'pos_quarters_pct': 29.0}
-RANDOM_Rplan {'trades': 2895, 'per_year': 292.1, 'win_rate': 46.9, 'avg_net_pct': -0.064, 'avg_R': -0.018, 'profit_factor': 0.98, 'cagr_pct': -4.11, 'max_dd_pct': -56.9, 'sharpe': -0.21, 'pos_quarters_pct': 46.0}
+OLD trained to 2025-04-01 259759 thr 0.644
+OLD trained to 2025-07-01 265615 thr 0.673
+OLD trained to 2025-10-01 271812 thr 0.663
+OLD trained to 2026-01-01 277826 thr 0.658
+OLD trained to 2026-04-01 283644 thr 0.666
+OLD trained to 2026-07-01 289464 thr 0.698
+OLD trained to 2026-10-01 295769 thr 0.695
+OLD_replica {'trades': 435, 'per_year': 49.8, 'win_rate': 63.0, 'avg_net_pct': 0.124, 'avg_R': 0.016, 'profit_factor': 1.04, 'cagr_pct': 0.42, 'max_dd_pct': -25.5, 'sharpe': 0.12, 'pos_quarters_pct': 34.0}
+RANDOM_Rplan {'trades': 2858, 'per_year': 288.4, 'win_rate': 46.6, 'avg_net_pct': 0.007, 'avg_R': -0.016, 'profit_factor': 1.0, 'cagr_pct': -2.04, 'max_dd_pct': -62.2, 'sharpe': -0.07, 'pos_quarters_pct': 41.0}
 {
  "NEWF_all_days": {
-  "trades": 2500,
-  "per_year": 252.7,
-  "win_rate": 47.0,
-  "avg_net_pct": 0.099,
-  "avg_R": 0.001,
-  "profit_factor": 1.04,
-  "cagr_pct": 1.0,
-  "max_dd_pct": -50.4,
-  "sharpe": 0.11,
-  "pos_quarters_pct": 49.0,
+  "trades": 2503,
+  "per_year": 252.9,
+  "win_rate": 47.4,
+  "avg_net_pct": 0.167,
+  "avg_R": 0.01,
+  "profit_factor": 1.06,
+  "cagr_pct": 2.72,
+  "max_dd_pct": -49.4,
+  "sharpe": 0.25,
+  "pos_quarters_pct": 51.0,
   "by_year": {
    "2017": {
-    "trades": 253,
-    "avg_net_pct": 0.7
+    "trades": 254,
+    "avg_net_pct": 0.71
    },
    "2018": {
-    "trades": 231,
-    "avg_net_pct": -1.03
+    "trades": 233,
+    "avg_net_pct": -0.97
    },
    "2019": {
-    "trades": 245,
-    "avg_net_pct": -1.0
+    "trades": 244,
+    "avg_net_pct": -0.96
    },
    "2020": {
-    "trades": 246,
-    "avg_net_pct": 1.23
+    "trades": 248,
+    "avg_net_pct": 1.09
    },
    "2021": {
     "trades": 271,
-    "avg_net_pct": 1.58
+    "avg_net_pct": 1.54
    },
    "2022": {
     "trades": 263,
-    "avg_net_pct": -0.62
+    "avg_net_pct": -0.66
    },
    "2023": {
-    "trades": 256,
-    "avg_net_pct": 0.62
+    "trades": 254,
+    "avg_net_pct": 0.76
    },
    "2024": {
-    "trades": 255,
-    "avg_net_pct": -0.38
+    "trades": 254,
+    "avg_net_pct": 0.14
    },
    "2025": {
-    "trades": 257,
-    "avg_net_pct": -0.49
+    "trades": 259,
+    "avg_net_pct": -0.45
    },
    "2026": {
     "trades": 223,
-    "avg_net_pct": 0.24
+    "avg_net_pct": 0.31
    }
   }
  },
  "NEWF_regime": {
-  "trades": 1734,
-  "per_year": 175.4,
+  "trades": 1733,
+  "per_year": 175.2,
   "win_rate": 47.1,
-  "avg_net_pct": 0.15,
-  "avg_R": 0.003,
-  "profit_factor": 1.06,
-  "cagr_pct": 1.79,
-  "max_dd_pct": -32.1,
-  "sharpe": 0.2,
-  "pos_quarters_pct": 44.0,
+  "avg_net_pct": 0.122,
+  "avg_R": -0.003,
+  "profit_factor": 1.05,
+  "cagr_pct": 1.31,
+  "max_dd_pct": -32.6,
+  "sharpe": 0.16,
+  "pos_quarters_pct": 41.0,
   "by_year": {
    "2017": {
-    "trades": 248,
-    "avg_net_pct": 0.63
+    "trades": 247,
+    "avg_net_pct": 0.52
    },
    "2018": {
-    "trades": 126,
-    "avg_net_pct": -1.22
+    "trades": 125,
+    "avg_net_pct": -1.31
    },
    "2019": {
-    "trades": 157,
-    "avg_net_pct": -1.32
+    "trades": 159,
+    "avg_net_pct": -1.35
    },
    "2020": {
-    "trades": 149,
-    "avg_net_pct": 1.58
+    "trades": 148,
+    "avg_net_pct": 1.39
    },
    "2021": {
-    "trades": 249,
-    "avg_net_pct": 1.27
+    "trades": 251,
+    "avg_net_pct": 1.2
    },
    "2022": {
-    "trades": 149,
-    "avg_net_pct": -0.62
+    "trades": 148,
+    "avg_net_pct": -0.58
    },
    "2023": {
-    "trades": 222,
-    "avg_net_pct": 0.7
+    "trades": 220,
+    "avg_net_pct": 0.77
    },
    "2024": {
-    "trades": 226,
-    "avg_net_pct": -0.28
+    "trades": 225,
+    "avg_net_pct": -0.22
    },
    "2025": {
     "trades": 163,
-    "avg_net_pct": -0.3
+    "avg_net_pct": -0.33
    },
    "2026": {
-    "trades": 45,
-    "avg_net_pct": -0.82
+    "trades": 47,
+    "avg_net_pct": -0.5
    }
   }
  },
  "NEWM_all_days": {
-  "trades": 2838,
-  "per_year": 286.5,
-  "win_rate": 49.4,
-  "avg_net_pct": 0.404,
+  "trades": 2828,
+  "per_year": 285.5,
+  "win_rate": 49.6,
+  "avg_net_pct": 0.4,
   "avg_R": 0.029,
   "profit_factor": 1.15,
-  "cagr_pct": 8.9,
-  "max_dd_pct": -48.2,
-  "sharpe": 0.59,
-  "pos_quarters_pct": 62.0,
+  "cagr_pct": 8.99,
+  "max_dd_pct": -50.8,
+  "sharpe": 0.62,
+  "pos_quarters_pct": 54.0,
   "by_year": {
    "2017": {
-    "trades": 289,
-    "avg_net_pct": 0.93
+    "trades": 284,
+    "avg_net_pct": 1.13
    },
    "2018": {
-    "trades": 289,
-    "avg_net_pct": -0.47
+    "trades": 294,
+    "avg_net_pct": -0.62
    },
    "2019": {
-    "trades": 280,
-    "avg_net_pct": -0.18
+    "trades": 279,
+    "avg_net_pct": -0.33
    },
    "2020": {
-    "trades": 295,
-    "avg_net_pct": 1.16
+    "trades": 287,
+    "avg_net_pct": 1.83
    },
    "2021": {
-    "trades": 286,
-    "avg_net_pct": 0.51
+    "trades": 283,
+    "avg_net_pct": 0.01
    },
    "2022": {
-    "trades": 296,
-    "avg_net_pct": -0.53
+    "trades": 295,
+    "avg_net_pct": -0.47
    },
    "2023": {
-    "trades": 278,
-    "avg_net_pct": 0.79
+    "trades": 279,
+    "avg_net_pct": 0.95
    },
    "2024": {
-    "trades": 285,
-    "avg_net_pct": 1.25
+    "trades": 286,
+    "avg_net_pct": 1.3
    },
    "2025": {
-    "trades": 283,
-    "avg_net_pct": 0.1
+    "trades": 284,
+    "avg_net_pct": -0.03
    },
    "2026": {
     "trades": 257,
-    "avg_net_pct": 0.51
+    "avg_net_pct": 0.28
    }
   }
  },
  "NEWM_regime": {
-  "trades": 1941,
-  "per_year": 196.3,
-  "win_rate": 46.8,
-  "avg_net_pct": 0.158,
-  "avg_R": 0.009,
-  "profit_factor": 1.06,
-  "cagr_pct": 1.77,
-  "max_dd_pct": -38.0,
-  "sharpe": 0.19,
-  "pos_quarters_pct": 41.0,
+  "trades": 1953,
+  "per_year": 197.5,
+  "win_rate": 46.4,
+  "avg_net_pct": 0.081,
+  "avg_R": -0.002,
+  "profit_factor": 1.03,
+  "cagr_pct": 0.43,
+  "max_dd_pct": -34.9,
+  "sharpe": 0.07,
+  "pos_quarters_pct": 44.0,
   "by_year": {
    "2017": {
     "trades": 276,
-    "avg_net_pct": 0.69
+    "avg_net_pct": 0.85
    },
    "2018": {
-    "trades": 156,
-    "avg_net_pct": -1.83
+    "trades": 157,
+    "avg_net_pct": -1.32
    },
    "2019": {
-    "trades": 178,
-    "avg_net_pct": -0.41
+    "trades": 171,
+    "avg_net_pct": -0.19
    },
    "2020": {
-    "trades": 182,
-    "avg_net_pct": 1.85
+    "trades": 176,
+    "avg_net_pct": 2.04
    },
    "2021": {
-    "trades": 267,
-    "avg_net_pct": 0.34
+    "trades": 270,
+    "avg_net_pct": -0.24
    },
    "2022": {
-    "trades": 169,
-    "avg_net_pct": -1.2
+    "trades": 179,
+    "avg_net_pct": -1.16
    },
    "2023": {
-    "trades": 235,
-    "avg_net_pct": 0.36
+    "trades": 238,
+    "avg_net_pct": 0.24
    },
    "2024": {
-    "trades": 243,
-    "avg_net_pct": 0.97
+    "trades": 247,
+    "avg_net_pct": 0.73
    },
    "2025": {
-    "trades": 184,
-    "avg_net_pct": 0.15
+    "trades": 188,
+    "avg_net_pct": -0.37
    },
    "2026": {
     "trades": 51,
-    "avg_net_pct": -1.99
+    "avg_net_pct": -1.79
    }
   }
  },
  "BLEND_regime": {
   "trades": 1964,
-  "per_year": 198.7,
-  "win_rate": 47.7,
-  "avg_net_pct": 0.095,
-  "avg_R": -0.009,
-  "profit_factor": 1.04,
-  "cagr_pct": NaN,
-  "max_dd_pct": -34.1,
-  "sharpe": 0.09,
-  "pos_quarters_pct": 46.0,
+  "per_year": 198.6,
+  "win_rate": 46.5,
+  "avg_net_pct": 0.06,
+  "avg_R": -0.007,
+  "profit_factor": 1.02,
+  "cagr_pct": 0.01,
+  "max_dd_pct": -40.6,
+  "sharpe": 0.03,
+  "pos_quarters_pct": 38.0,
   "by_year": {
    "2017": {
-    "trades": 278,
+    "trades": 276,
     "avg_net_pct": 0.23
    },
    "2018": {
-    "trades": 164,
-    "avg_net_pct": -1.1
+    "trades": 153,
+    "avg_net_pct": -1.36
    },
    "2019": {
-    "trades": 175,
-    "avg_net_pct": -0.63
+    "trades": 177,
+    "avg_net_pct": -0.27
    },
    "2020": {
-    "trades": 183,
-    "avg_net_pct": 1.73
+    "trades": 178,
+    "avg_net_pct": 1.81
    },
    "2021": {
-    "trades": 270,
-    "avg_net_pct": 0.81
+    "trades": 276,
+    "avg_net_pct": 0.82
    },
    "2022": {
-    "trades": 168,
-    "avg_net_pct": -0.76
+    "trades": 171,
+    "avg_net_pct": -0.73
    },
    "2023": {
-    "trades": 246,
-    "avg_net_pct": 0.63
+    "trades": 241,
+    "avg_net_pct": 0.35
    },
    "2024": {
-    "trades": 246,
-    "avg_net_pct": 0.06
+    "trades": 248,
+    "avg_net_pct": -0.03
    },
    "2025": {
-    "trades": 184,
-    "avg_net_pct": -0.23
+    "trades": 191,
+    "avg_net_pct": -0.51
    },
    "2026": {
-    "trades": 49,
-    "avg_net_pct": -2.49
+    "trades": 53,
+    "avg_net_pct": -1.71
    }
   }
  },
  "OLD_replica": {
-  "trades": 422,
-  "per_year": 48.3,
-  "win_rate": 62.3,
-  "avg_net_pct": -0.029,
-  "avg_R": -0.004,
-  "profit_factor": 0.99,
-  "cagr_pct": -0.33,
-  "max_dd_pct": -27.4,
-  "sharpe": -0.02,
-  "pos_quarters_pct": 29.0,
+  "trades": 435,
+  "per_year": 49.8,
+  "win_rate": 63.0,
+  "avg_net_pct": 0.124,
+  "avg_R": 0.016,
+  "profit_factor": 1.04,
+  "cagr_pct": 0.42,
+  "max_dd_pct": -25.5,
+  "sharpe": 0.12,
+  "pos_quarters_pct": 34.0,
   "by_year": {
    "2017": {
-    "trades": 21,
-    "avg_net_pct": 1.89
+    "trades": 16,
+    "avg_net_pct": 0.56
    },
    "2018": {
-    "trades": 96,
-    "avg_net_pct": -2.01
+    "trades": 101,
+    "avg_net_pct": -1.55
    },
    "2019": {
-    "trades": 16,
-    "avg_net_pct": -0.21
+    "trades": 19,
+    "avg_net_pct": -1.74
    },
    "2020": {
-    "trades": 120,
-    "avg_net_pct": 0.0
+    "trades": 121,
+    "avg_net_pct": 0.56
    },
    "2022": {
-    "trades": 44,
-    "avg_net_pct": 1.28
+    "trades": 49,
+    "avg_net_pct": 0.61
    },
    "2023": {
-    "trades": 33,
-    "avg_net_pct": 1.55
+    "trades": 31,
+    "avg_net_pct": 1.39
    },
    "2024": {
     "trades": 43,
-    "avg_net_pct": 0.84
+    "avg_net_pct": 0.43
    },
    "2025": {
-    "trades": 27,
-    "avg_net_pct": 0.15
+    "trades": 31,
+    "avg_net_pct": 1.99
    },
    "2026": {
-    "trades": 22,
-    "avg_net_pct": -0.16
+    "trades": 24,
+    "avg_net_pct": 0.57
    }
   }
  },
  "RANDOM_Rplan": {
-  "trades": 2895,
-  "per_year": 292.1,
-  "win_rate": 46.9,
-  "avg_net_pct": -0.064,
-  "avg_R": -0.018,
-  "profit_factor": 0.98,
-  "cagr_pct": -4.11,
-  "max_dd_pct": -56.9,
-  "sharpe": -0.21,
-  "pos_quarters_pct": 46.0,
+  "trades": 2858,
+  "per_year": 288.4,
+  "win_rate": 46.6,
+  "avg_net_pct": 0.007,
+  "avg_R": -0.016,
+  "profit_factor": 1.0,
+  "cagr_pct": -2.04,
+  "max_dd_pct": -62.2,
+  "sharpe": -0.07,
+  "pos_quarters_pct": 41.0,
   "by_year": {
    "2017": {
-    "trades": 290,
-    "avg_net_pct": 0.56
+    "trades": 284,
+    "avg_net_pct": 0.97
    },
    "2018": {
     "trades": 292,
-    "avg_net_pct": -1.51
+    "avg_net_pct": -1.26
    },
    "2019": {
-    "trades": 276,
-    "avg_net_pct": 0.16
+    "trades": 277,
+    "avg_net_pct": -0.25
    },
    "2020": {
-    "trades": 296,
-    "avg_net_pct": 0.54
+    "trades": 297,
+    "avg_net_pct": 0.23
    },
    "2021": {
-    "trades": 292,
-    "avg_net_pct": 0.52
+    "trades": 289,
+    "avg_net_pct": 0.35
    },
    "2022": {
-    "trades": 311,
-    "avg_net_pct": -0.59
+    "trades": 290,
+    "avg_net_pct": -0.42
    },
    "2023": {
-    "trades": 287,
-    "avg_net_pct": 0.72
+    "trades": 281,
+    "avg_net_pct": 1.09
    },
    "2024": {
     "trades": 292,
-    "avg_net_pct": 0.34
+    "avg_net_pct": 0.16
    },
    "2025": {
-    "trades": 295,
-    "avg_net_pct": -0.83
+    "trades": 293,
+    "avg_net_pct": -0.28
    },
    "2026": {
-    "trades": 264,
+    "trades": 263,
     "avg_net_pct": -0.52
    }
   }
  },
  "NIFTY_buy_hold": {
-  "cagr_pct": 12.33,
+  "cagr_pct": 12.32,
   "max_dd_pct": -38.4,
   "sharpe": 0.81
  }
