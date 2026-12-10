@@ -1,0 +1,2 @@
+NEWF_all_days {'trades': 2500, 'per_year': 252.7, 'win_rate': 47.0, 'avg_net_pct': 0.099, 'avg_R': 0.001, 'profit_factor': 1.04, 'cagr_pct': 1.0, 'max_dd_pct': -50.4, 'sharpe': 0.11, 'pos_quarters_pct': 49.0}
+NEWF_regime {'trades': 1734, 'per_year': 175.4, 'win_rate': 47.1, 'avg_net_pct': 0.15, 'avg_R': 0.003, 'profit_factor': 1.06, 'cagr_pct': 1.79, 'max_dd_pct': -32.1, 'sharpe': 0.2, 'pos_quarters_pct': 44.0}
