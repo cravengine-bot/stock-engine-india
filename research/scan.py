@@ -59,9 +59,14 @@ def main():
     dates = X.index.get_level_values(0)
     cut = p['c'].index[-(HOLD + EMBARGO)]
     tr = (dates < cut) & y.notna().values & (dates.dayofyear % 3 == 0)
-    model = lgb.train(NEW_PARAMS, lgb.Dataset(X[tr], y[tr]), 300)
     te = dates == today
-    score = pd.Series(model.predict(X[te]), index=X.index[te].get_level_values(1)).sort_values(ascending=False)
+    # Round 4 (pre-declared rule passed): average the ranks of 5 seeded models (AVG5).
+    score = 0
+    for sd in (1, 2, 3, 4, 5):
+        params = {**NEW_PARAMS, 'seed': sd, 'deterministic': True, 'force_row_wise': True}
+        model = lgb.train(params, lgb.Dataset(X[tr], y[tr]), 300)
+        score = score + pd.Series(model.predict(X[te]), index=X.index[te].get_level_values(1)).rank(pct=True) / 5
+    score = score.sort_values(ascending=False)
     rank = score.rank(ascending=False)
 
     # ---- model portfolio
@@ -151,8 +156,9 @@ def main():
                   'idle_slots': K - len(state['holdings']) - len(buys) + len(sells),
                   'idle_note': 'Unused slots are kept in a Nifty 50 ETF (as in the backtest).',
                   'track_record': record},
-        'backtest': {'source': 'research/swing2.py, reports branch', 'unseen_2025_26_cagr_pct': 10.0,
-                     'nifty_2025_26_cagr_pct': 4.67, 'dev_2017_24_cagr_pct': 20.45, 'max_drawdown_pct': -52.1},
+        'backtest': {'source': 'research/swing4.py AVG5 (5-seed average), reports branch', 'unseen_2025_26_cagr_pct': 14.88,
+                     'nifty_2025_26_cagr_pct': 4.73, 'dev_2017_24_cagr_pct': 23.35, 'max_drawdown_pct': -51.9,
+                     'single_seed_unseen_range_pct': [9.71, 12.9]},
         'disclaimer': 'Model output for education, not investment advice. Backtests do not guarantee future returns.',
     }
     json.dump(latest, open(f'{PLANS}/latest.json', 'w'), indent=1)
