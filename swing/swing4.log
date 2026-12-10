@@ -1,0 +1,99 @@
+seeds to 2017-01-01
+seeds to 2017-04-01
+seeds to 2017-07-01
+seeds to 2017-10-01
+seeds to 2018-01-01
+seeds to 2018-04-01
+seeds to 2018-07-01
+seeds to 2018-10-01
+seeds to 2019-01-01
+seeds to 2019-04-01
+seeds to 2019-07-01
+seeds to 2019-10-01
+seeds to 2020-01-01
+seeds to 2020-04-01
+seeds to 2020-07-01
+seeds to 2020-10-01
+seeds to 2021-01-01
+seeds to 2021-04-01
+seeds to 2021-07-01
+seeds to 2021-10-01
+seeds to 2022-01-01
+seeds to 2022-04-01
+seeds to 2022-07-01
+seeds to 2022-10-01
+seeds to 2023-01-01
+seeds to 2023-04-01
+seeds to 2023-07-01
+seeds to 2023-10-01
+seeds to 2024-01-01
+seeds to 2024-04-01
+seeds to 2024-07-01
+seeds to 2024-10-01
+seeds to 2025-01-01
+seeds to 2025-04-01
+seeds to 2025-07-01
+seeds to 2025-10-01
+seeds to 2026-01-01
+seeds to 2026-04-01
+seeds to 2026-07-01
+seeds to 2026-10-01
+SEED_1 {"dev": {"cagr_pct": 20.59, "nifty_cagr_pct": 14.2, "sharpe": 0.94, "max_dd_pct": -53.9}, "holdout": {"cagr_pct": 10.41, "nifty_cagr_pct": 4.73, "sharpe": 0.55, "max_dd_pct": -21.7}, "full": {"cagr_pct": 18.7, "nifty_cagr_pct": 12.33, "sharpe": 0.87, "max_dd_pct": -53.9}}
+SEED_2 {"dev": {"cagr_pct": 23.6, "nifty_cagr_pct": 14.2, "sharpe": 1.04, "max_dd_pct": -59.0}, "holdout": {"cagr_pct": 12.9, "nifty_cagr_pct": 4.73, "sharpe": 0.65, "max_dd_pct": -21.7}, "full": {"cagr_pct": 21.55, "nifty_cagr_pct": 12.33, "sharpe": 0.97, "max_dd_pct": -59.0}}
+SEED_3 {"dev": {"cagr_pct": 22.37, "nifty_cagr_pct": 14.2, "sharpe": 1.02, "max_dd_pct": -55.8}, "holdout": {"cagr_pct": 11.79, "nifty_cagr_pct": 4.73, "sharpe": 0.61, "max_dd_pct": -18.1}, "full": {"cagr_pct": 20.36, "nifty_cagr_pct": 12.33, "sharpe": 0.95, "max_dd_pct": -55.8}}
+SEED_4 {"dev": {"cagr_pct": 23.58, "nifty_cagr_pct": 14.2, "sharpe": 1.06, "max_dd_pct": -51.1}, "holdout": {"cagr_pct": 12.9, "nifty_cagr_pct": 4.73, "sharpe": 0.66, "max_dd_pct": -20.7}, "full": {"cagr_pct": 21.61, "nifty_cagr_pct": 12.33, "sharpe": 0.99, "max_dd_pct": -51.1}}
+SEED_5 {"dev": {"cagr_pct": 24.23, "nifty_cagr_pct": 14.2, "sharpe": 1.08, "max_dd_pct": -53.3}, "holdout": {"cagr_pct": 9.71, "nifty_cagr_pct": 4.73, "sharpe": 0.53, "max_dd_pct": -21.8}, "full": {"cagr_pct": 21.33, "nifty_cagr_pct": 12.33, "sharpe": 0.97, "max_dd_pct": -53.3}}
+AVG5 {"dev": {"cagr_pct": 23.35, "nifty_cagr_pct": 14.2, "sharpe": 1.04, "max_dd_pct": -51.9}, "holdout": {"cagr_pct": 14.88, "nifty_cagr_pct": 4.73, "sharpe": 0.74, "max_dd_pct": -19.0}, "full": {"cagr_pct": 21.81, "nifty_cagr_pct": 12.33, "sharpe": 0.99, "max_dd_pct": -51.9}}
+{
+ "dev": {
+  "cagr_pct": {
+   "min": 20.59,
+   "median": 23.58,
+   "max": 24.23
+  },
+  "sharpe": {
+   "min": 0.94,
+   "median": 1.04,
+   "max": 1.08
+  },
+  "max_dd_pct": {
+   "min": -59.0,
+   "median": -53.9,
+   "max": -51.1
+  }
+ },
+ "holdout": {
+  "cagr_pct": {
+   "min": 9.71,
+   "median": 11.79,
+   "max": 12.9
+  },
+  "sharpe": {
+   "min": 0.53,
+   "median": 0.61,
+   "max": 0.66
+  },
+  "max_dd_pct": {
+   "min": -21.8,
+   "median": -21.7,
+   "max": -18.1
+  }
+ },
+ "full": {
+  "cagr_pct": {
+   "min": 18.7,
+   "median": 21.33,
+   "max": 21.61
+  },
+  "sharpe": {
+   "min": 0.87,
+   "median": 0.97,
+   "max": 0.99
+  },
+  "max_dd_pct": {
+   "min": -59.0,
+   "median": -53.9,
+   "max": -51.1
+  }
+ }
+}

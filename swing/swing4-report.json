@@ -1,0 +1,357 @@
+{
+ "results": {
+  "SEED_1": {
+   "dev": {
+    "cagr_pct": 20.59,
+    "nifty_cagr_pct": 14.2,
+    "sharpe": 0.94,
+    "nifty_sharpe": 0.89,
+    "max_dd_pct": -53.9,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 7.55,
+    "beta": 0.95,
+    "beat_nifty_quarters_pct": 61,
+    "trades": 1144,
+    "trades_per_year": 143.1,
+    "win_rate": 53.4,
+    "avg_net_pct": 1.67,
+    "stops": 152
+   },
+   "holdout": {
+    "cagr_pct": 10.41,
+    "nifty_cagr_pct": 4.73,
+    "sharpe": 0.55,
+    "nifty_sharpe": 0.41,
+    "max_dd_pct": -21.7,
+    "nifty_max_dd_pct": -15.6,
+    "alpha_pct_yr": 6.95,
+    "beta": 1.03,
+    "beat_nifty_quarters_pct": 57,
+    "trades": 410,
+    "trades_per_year": 211.8,
+    "win_rate": 50.0,
+    "avg_net_pct": 0.79,
+    "stops": 39
+   },
+   "full": {
+    "cagr_pct": 18.7,
+    "nifty_cagr_pct": 12.33,
+    "sharpe": 0.87,
+    "nifty_sharpe": 0.81,
+    "max_dd_pct": -53.9,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 7.48,
+    "beta": 0.96,
+    "beat_nifty_quarters_pct": 59,
+    "trades": 1554,
+    "trades_per_year": 156.4,
+    "win_rate": 52.5,
+    "avg_net_pct": 1.44,
+    "stops": 191
+   }
+  },
+  "SEED_2": {
+   "dev": {
+    "cagr_pct": 23.6,
+    "nifty_cagr_pct": 14.2,
+    "sharpe": 1.04,
+    "nifty_sharpe": 0.89,
+    "max_dd_pct": -59.0,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 9.93,
+    "beta": 0.97,
+    "beat_nifty_quarters_pct": 65,
+    "trades": 1159,
+    "trades_per_year": 145.0,
+    "win_rate": 53.5,
+    "avg_net_pct": 1.87,
+    "stops": 152
+   },
+   "holdout": {
+    "cagr_pct": 12.9,
+    "nifty_cagr_pct": 4.73,
+    "sharpe": 0.65,
+    "nifty_sharpe": 0.41,
+    "max_dd_pct": -21.7,
+    "nifty_max_dd_pct": -15.6,
+    "alpha_pct_yr": 8.97,
+    "beta": 1.07,
+    "beat_nifty_quarters_pct": 86,
+    "trades": 417,
+    "trades_per_year": 215.4,
+    "win_rate": 52.0,
+    "avg_net_pct": 0.78,
+    "stops": 38
+   },
+   "full": {
+    "cagr_pct": 21.55,
+    "nifty_cagr_pct": 12.33,
+    "sharpe": 0.97,
+    "nifty_sharpe": 0.81,
+    "max_dd_pct": -59.0,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 9.73,
+    "beta": 0.98,
+    "beat_nifty_quarters_pct": 67,
+    "trades": 1576,
+    "trades_per_year": 158.7,
+    "win_rate": 53.1,
+    "avg_net_pct": 1.58,
+    "stops": 190
+   }
+  },
+  "SEED_3": {
+   "dev": {
+    "cagr_pct": 22.37,
+    "nifty_cagr_pct": 14.2,
+    "sharpe": 1.02,
+    "nifty_sharpe": 0.89,
+    "max_dd_pct": -55.8,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 8.42,
+    "beta": 0.99,
+    "beat_nifty_quarters_pct": 61,
+    "trades": 1173,
+    "trades_per_year": 146.7,
+    "win_rate": 54.0,
+    "avg_net_pct": 1.76,
+    "stops": 143
+   },
+   "holdout": {
+    "cagr_pct": 11.79,
+    "nifty_cagr_pct": 4.73,
+    "sharpe": 0.61,
+    "nifty_sharpe": 0.41,
+    "max_dd_pct": -18.1,
+    "nifty_max_dd_pct": -15.6,
+    "alpha_pct_yr": 8.1,
+    "beta": 1.03,
+    "beat_nifty_quarters_pct": 71,
+    "trades": 432,
+    "trades_per_year": 223.2,
+    "win_rate": 53.5,
+    "avg_net_pct": 0.72,
+    "stops": 44
+   },
+   "full": {
+    "cagr_pct": 20.36,
+    "nifty_cagr_pct": 12.33,
+    "sharpe": 0.95,
+    "nifty_sharpe": 0.81,
+    "max_dd_pct": -55.8,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 8.4,
+    "beta": 0.99,
+    "beat_nifty_quarters_pct": 62,
+    "trades": 1605,
+    "trades_per_year": 161.6,
+    "win_rate": 53.9,
+    "avg_net_pct": 1.48,
+    "stops": 187
+   }
+  },
+  "SEED_4": {
+   "dev": {
+    "cagr_pct": 23.58,
+    "nifty_cagr_pct": 14.2,
+    "sharpe": 1.06,
+    "nifty_sharpe": 0.89,
+    "max_dd_pct": -51.1,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 9.78,
+    "beta": 0.97,
+    "beat_nifty_quarters_pct": 68,
+    "trades": 1142,
+    "trades_per_year": 142.8,
+    "win_rate": 54.3,
+    "avg_net_pct": 1.88,
+    "stops": 134
+   },
+   "holdout": {
+    "cagr_pct": 12.9,
+    "nifty_cagr_pct": 4.73,
+    "sharpe": 0.66,
+    "nifty_sharpe": 0.41,
+    "max_dd_pct": -20.7,
+    "nifty_max_dd_pct": -15.6,
+    "alpha_pct_yr": 9.19,
+    "beta": 1.02,
+    "beat_nifty_quarters_pct": 71,
+    "trades": 409,
+    "trades_per_year": 211.3,
+    "win_rate": 53.5,
+    "avg_net_pct": 0.81,
+    "stops": 35
+   },
+   "full": {
+    "cagr_pct": 21.61,
+    "nifty_cagr_pct": 12.33,
+    "sharpe": 0.99,
+    "nifty_sharpe": 0.81,
+    "max_dd_pct": -51.1,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 9.75,
+    "beta": 0.98,
+    "beat_nifty_quarters_pct": 67,
+    "trades": 1551,
+    "trades_per_year": 156.1,
+    "win_rate": 54.1,
+    "avg_net_pct": 1.6,
+    "stops": 169
+   }
+  },
+  "SEED_5": {
+   "dev": {
+    "cagr_pct": 24.23,
+    "nifty_cagr_pct": 14.2,
+    "sharpe": 1.08,
+    "nifty_sharpe": 0.89,
+    "max_dd_pct": -53.3,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 10.44,
+    "beta": 0.96,
+    "beat_nifty_quarters_pct": 71,
+    "trades": 1191,
+    "trades_per_year": 149.0,
+    "win_rate": 53.4,
+    "avg_net_pct": 1.87,
+    "stops": 138
+   },
+   "holdout": {
+    "cagr_pct": 9.71,
+    "nifty_cagr_pct": 4.73,
+    "sharpe": 0.53,
+    "nifty_sharpe": 0.41,
+    "max_dd_pct": -21.8,
+    "nifty_max_dd_pct": -15.6,
+    "alpha_pct_yr": 6.24,
+    "beta": 1.03,
+    "beat_nifty_quarters_pct": 57,
+    "trades": 410,
+    "trades_per_year": 211.8,
+    "win_rate": 52.4,
+    "avg_net_pct": 0.75,
+    "stops": 40
+   },
+   "full": {
+    "cagr_pct": 21.33,
+    "nifty_cagr_pct": 12.33,
+    "sharpe": 0.97,
+    "nifty_sharpe": 0.81,
+    "max_dd_pct": -53.3,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 9.58,
+    "beta": 0.97,
+    "beat_nifty_quarters_pct": 67,
+    "trades": 1601,
+    "trades_per_year": 161.2,
+    "win_rate": 53.2,
+    "avg_net_pct": 1.58,
+    "stops": 178
+   }
+  },
+  "AVG5": {
+   "dev": {
+    "cagr_pct": 23.35,
+    "nifty_cagr_pct": 14.2,
+    "sharpe": 1.04,
+    "nifty_sharpe": 0.89,
+    "max_dd_pct": -51.9,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 9.59,
+    "beta": 0.97,
+    "beat_nifty_quarters_pct": 71,
+    "trades": 1112,
+    "trades_per_year": 139.1,
+    "win_rate": 53.1,
+    "avg_net_pct": 1.94,
+    "stops": 142
+   },
+   "holdout": {
+    "cagr_pct": 14.88,
+    "nifty_cagr_pct": 4.73,
+    "sharpe": 0.74,
+    "nifty_sharpe": 0.41,
+    "max_dd_pct": -19.0,
+    "nifty_max_dd_pct": -15.6,
+    "alpha_pct_yr": 10.87,
+    "beta": 1.03,
+    "beat_nifty_quarters_pct": 71,
+    "trades": 406,
+    "trades_per_year": 209.7,
+    "win_rate": 53.7,
+    "avg_net_pct": 0.93,
+    "stops": 38
+   },
+   "full": {
+    "cagr_pct": 21.81,
+    "nifty_cagr_pct": 12.33,
+    "sharpe": 0.99,
+    "nifty_sharpe": 0.81,
+    "max_dd_pct": -51.9,
+    "nifty_max_dd_pct": -38.4,
+    "alpha_pct_yr": 9.89,
+    "beta": 0.98,
+    "beat_nifty_quarters_pct": 69,
+    "trades": 1518,
+    "trades_per_year": 152.8,
+    "win_rate": 53.3,
+    "avg_net_pct": 1.67,
+    "stops": 180
+   }
+  }
+ },
+ "single_seed_spread": {
+  "dev": {
+   "cagr_pct": {
+    "min": 20.59,
+    "median": 23.58,
+    "max": 24.23
+   },
+   "sharpe": {
+    "min": 0.94,
+    "median": 1.04,
+    "max": 1.08
+   },
+   "max_dd_pct": {
+    "min": -59.0,
+    "median": -53.9,
+    "max": -51.1
+   }
+  },
+  "holdout": {
+   "cagr_pct": {
+    "min": 9.71,
+    "median": 11.79,
+    "max": 12.9
+   },
+   "sharpe": {
+    "min": 0.53,
+    "median": 0.61,
+    "max": 0.66
+   },
+   "max_dd_pct": {
+    "min": -21.8,
+    "median": -21.7,
+    "max": -18.1
+   }
+  },
+  "full": {
+   "cagr_pct": {
+    "min": 18.7,
+    "median": 21.33,
+    "max": 21.61
+   },
+   "sharpe": {
+    "min": 0.87,
+    "median": 0.97,
+    "max": 0.99
+   },
+   "max_dd_pct": {
+    "min": -59.0,
+    "median": -53.9,
+    "max": -51.1
+   }
+  }
+ }
+}
