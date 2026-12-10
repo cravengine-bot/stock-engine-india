@@ -1,0 +1,42 @@
+name: Research (walk-forward backtests)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['research/**', '.github/workflows/research.yml']
+permissions:
+  contents: write
+concurrency: research
+jobs:
+  swing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r research/requirements.txt
+      - name: Download data
+        run: python research/data.py
+      - name: Leak check on random-walk data
+        run: |
+          NSYM=150 python research/make_synth.py /tmp/synth
+          DATA_DIR=/tmp/synth OUT_DIR=out/synthetic python research/walkforward.py > out-synth.log
+      - name: Walk-forward on real data
+        run: python research/walkforward.py | tee out/swing.log
+      - name: Intraday walk-forward (needs the UPSTOX_TOKEN secret)
+        if: env.UPSTOX_TOKEN != ''
+        env:
+          UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+        run: python research/intraday.py | tee out/intraday.log
+      - name: Publish report to the reports branch
+        run: |
+          mkdir -p /tmp/rep && cp -r out/* /tmp/rep/
+          git config user.name research-bot && git config user.email research-bot@users.noreply.github.com
+          git fetch origin reports:reports 2>/dev/null && git checkout -q reports || git checkout -q --orphan reports
+          git rm -rq --cached . 2>/dev/null || true
+          rm -rf swing && mkdir -p swing && cp -r /tmp/rep/* swing/
+          git add -f swing && git commit -qm "report ${GITHUB_SHA::7}" && git push -q origin reports
