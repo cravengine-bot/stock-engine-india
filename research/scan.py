@@ -36,8 +36,12 @@ def r2(x):
 def main():
     os.makedirs(PLANS, exist_ok=True)
     px = pd.read_parquet(f'{DATA}/daily.parquet')
+    now = pd.Timestamp.now(tz='Asia/Kolkata')
+    if now.hour * 60 + now.minute < 16 * 60:                     # before 4 PM IST today's bar is still forming
+        px = px[px.date < now.normalize().tz_localize(None)]
     uni = pd.read_csv(f'{DATA}/universe.csv')
     idx = pd.read_parquet(f'{DATA}/index.parquet')
+    idx = idx[idx.date <= px.date.max()]
     p = F.panels(px)
     mkt = F.market(p, idx)
     feats, raw, atr = F.new_features(p, uni, mkt)
