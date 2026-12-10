@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T05:34:47+00:00",
+ "generated_at": "2026-12-10T15:15:54+00:00",
  "data_date": "2026-12-10",
  "for_session": "2026-12-11",
  "rebalance_day": false,
  "market": {
-  "nifty": 25875.35,
-  "nifty_vs_200dma_pct": 7.78,
-  "breadth_pct": 39.03,
-  "vix": 14.32
+  "nifty": 25719.45,
+  "nifty_vs_200dma_pct": 7.13,
+  "breadth_pct": 58.23,
+  "vix": 14.52
  },
  "swing": {
   "buy": [],
@@ -15,104 +15,104 @@
   "holdings": [],
   "top20": [
    {
-    "sym": "IGIL",
-    "rank": 1,
-    "industry": "Services"
-   },
-   {
     "sym": "CASTROLIND",
-    "rank": 2,
+    "rank": 1,
     "industry": "Oil Gas & Consumable Fuels"
    },
    {
     "sym": "MANKIND",
-    "rank": 3,
+    "rank": 2,
     "industry": "Healthcare"
    },
    {
-    "sym": "STARHEALTH",
-    "rank": 4,
-    "industry": "Financial Services"
+    "sym": "IGIL",
+    "rank": 3,
+    "industry": "Services"
    },
    {
-    "sym": "GLAXO",
+    "sym": "PETRONET",
+    "rank": 4,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "VIJAYA",
     "rank": 5,
     "industry": "Healthcare"
    },
    {
-    "sym": "RAINBOW",
+    "sym": "ANANDRATHI",
     "rank": 6,
-    "industry": "Healthcare"
+    "industry": "Financial Services"
    },
    {
-    "sym": "ANTHEM",
+    "sym": "GESHIP",
     "rank": 7,
-    "industry": "Healthcare"
+    "industry": "Services"
    },
    {
-    "sym": "MARICO",
+    "sym": "GRAPHITE",
     "rank": 8,
-    "industry": "Fast Moving Consumer Goods"
+    "industry": "Capital Goods"
    },
    {
-    "sym": "AJANTPHARM",
+    "sym": "DRREDDY",
     "rank": 9,
     "industry": "Healthcare"
    },
    {
-    "sym": "KPRMILL",
+    "sym": "ANTHEM",
     "rank": 10,
-    "industry": "Textiles"
+    "industry": "Healthcare"
    },
    {
-    "sym": "TORNTPHARM",
+    "sym": "PVRINOX",
     "rank": 11,
-    "industry": "Healthcare"
+    "industry": "Media Entertainment & Publication"
    },
    {
-    "sym": "DRREDDY",
+    "sym": "PHOENIXLTD",
     "rank": 12,
-    "industry": "Healthcare"
+    "industry": "Realty"
    },
    {
-    "sym": "ADANIPORTS",
+    "sym": "EMCURE",
     "rank": 13,
-    "industry": "Services"
-   },
-   {
-    "sym": "TRIDENT",
-    "rank": 14,
-    "industry": "Textiles"
+    "industry": "Healthcare"
    },
    {
     "sym": "UNOMINDA",
-    "rank": 15,
+    "rank": 14,
     "industry": "Automobile and Auto Components"
    },
    {
-    "sym": "PTCIL",
-    "rank": 16,
-    "industry": "Capital Goods"
+    "sym": "ADANIPORTS",
+    "rank": 15,
+    "industry": "Services"
    },
    {
-    "sym": "ONGC",
+    "sym": "RAINBOW",
+    "rank": 16,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "COALINDIA",
     "rank": 17,
     "industry": "Oil Gas & Consumable Fuels"
    },
    {
-    "sym": "COALINDIA",
+    "sym": "AJANTPHARM",
     "rank": 18,
-    "industry": "Oil Gas & Consumable Fuels"
+    "industry": "Healthcare"
    },
    {
-    "sym": "TECHM",
+    "sym": "TORNTPHARM",
     "rank": 19,
-    "industry": "Information Technology"
+    "industry": "Healthcare"
    },
    {
-    "sym": "INDIACEM",
+    "sym": "MEDANTA",
     "rank": 20,
-    "industry": "Construction Materials"
+    "industry": "Healthcare"
    }
   ],
   "idle_slots": 10,
@@ -120,11 +120,15 @@
   "track_record": {}
  },
  "backtest": {
-  "source": "research/swing2.py, reports branch",
-  "unseen_2025_26_cagr_pct": 10.0,
-  "nifty_2025_26_cagr_pct": 4.67,
-  "dev_2017_24_cagr_pct": 20.45,
-  "max_drawdown_pct": -52.1
+  "source": "research/swing4.py AVG5 (5-seed average), reports branch",
+  "unseen_2025_26_cagr_pct": 14.88,
+  "nifty_2025_26_cagr_pct": 4.73,
+  "dev_2017_24_cagr_pct": 23.35,
+  "max_drawdown_pct": -51.9,
+  "single_seed_unseen_range_pct": [
+   9.71,
+   12.9
+  ]
  },
  "disclaimer": "Model output for education, not investment advice. Backtests do not guarantee future returns."
 }
