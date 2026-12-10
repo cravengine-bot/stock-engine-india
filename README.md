@@ -23,3 +23,11 @@ walk-forward backtests, and publishes reports to the `reports` branch.
 Secrets: `UPSTOX_TOKEN` (for 5-minute history).
 
 Not investment advice.
+
+## App (Rankwise)
+`app/` is an Expo (SDK 58) app that reads the published plans from the `plans` branch and the backtest reports from the
+`reports` branch. Every change under `app/` builds an APK and publishes it on the
+[Releases](https://github.com/cravengine-bot/stock-engine-india/releases/latest) page.
+- Swing: tomorrow's buys and sells with entry, stop, reference targets, quantity for your risk, and the model portfolio.
+- Intraday: 9:31 AM "stocks in play" plans, clearly marked PAPER ONLY until the live record proves them.
+- Record: live results of every published plan. Proof: walk-forward backtest vs Nifty and the old app.
