@@ -48,7 +48,7 @@ def market(p, idx):
     nifty = idx.set_index('date')['nifty'].reindex(p['c'].index).ffill()
     vix = idx.set_index('date')['vix'].reindex(p['c'].index).ffill()
     above50 = (p['c'] > p['c'].rolling(50).mean()).where(p['c'].notna())
-    breadth = above50.mean(axis=1)
+    breadth = above50.astype(float).mean(axis=1)
     return pd.DataFrame({'nifty': nifty, 'n_ma200': nifty / nifty.rolling(200).mean() - 1,
                          'n_r20': nifty.pct_change(20), 'vix': vix, 'breadth': breadth})
 
