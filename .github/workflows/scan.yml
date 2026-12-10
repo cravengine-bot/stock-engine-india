@@ -26,8 +26,13 @@ jobs:
           ls plans
       - name: Download data
         run: START=2014-01-01 python research/data.py
-      - name: Scan
+      - name: Swing scan
         run: python research/scan.py
+      - name: Settle today's intraday paper plans
+        env:
+          UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+        run: python research/intraday_scan.py settle || echo "settle failed"
+
       - name: Publish plans
         run: |
           cp -r plans /tmp/plans
@@ -36,5 +41,5 @@ jobs:
           git rm -rq --cached . 2>/dev/null || true
           find . -maxdepth 1 ! -name .git ! -name . -exec rm -rf {} +
           cp /tmp/plans/* .
-          git add latest.json state.json history.jsonl
+          git add -A .
           git commit -qm "plans $(date -u +%F)" && git push -q origin plans

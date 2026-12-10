@@ -1,0 +1,42 @@
+name: Morning intraday paper plans
+on:
+  schedule:
+    - cron: '1 4 * * 1-5'     # 9:31 AM IST, after the first 15 minutes
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: scan-morning
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r research/requirements.txt
+      - name: Load the model portfolio state
+        run: |
+          mkdir -p plans
+          git fetch -q origin plans:plans 2>/dev/null && git --work-tree=plans checkout plans -- . 2>/dev/null || true
+          ls plans
+      - name: Download data
+        run: START=2025-06-01 python research/data.py
+      - name: Intraday paper plans
+        env:
+          UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+        run: python research/intraday_scan.py morning
+      - name: Publish plans
+        run: |
+          cp -r plans /tmp/plans
+          git config user.name scan-bot && git config user.email scan-bot@users.noreply.github.com
+          git fetch -q origin plans:plans 2>/dev/null && git checkout -q -f plans || git checkout -q --orphan plans
+          git rm -rq --cached . 2>/dev/null || true
+          find . -maxdepth 1 ! -name .git ! -name . -exec rm -rf {} +
+          cp /tmp/plans/* .
+          git add -A .
+          git commit -qm "intraday paper $(date -u +%F)" && git push -q origin plans
