@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths: ['research/walkforward.py', 'research/swing2.py', 'research/intraday.py', 'research/features.py',
-            'research/sim.py', 'research/data.py', '.github/workflows/research.yml']
+            'research/sim.py', 'research/data.py', 'research/swing3.py', '.github/workflows/research.yml']
 permissions:
   contents: write
 concurrency: research
@@ -40,6 +40,8 @@ jobs:
         run: python research/walkforward.py | tee out/swing.log
       - name: Round 2 swing (rank portfolio, 2025-26 holdout)
         run: python research/swing2.py | tee out/swing2.log
+      - name: Round 3 swing (literature ideas, same holdout)
+        run: python research/swing3.py | tee out/swing3.log
       - name: Intraday walk-forward (needs the UPSTOX_TOKEN secret)
         if: env.UPSTOX_TOKEN != ''
         env:

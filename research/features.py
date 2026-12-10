@@ -113,3 +113,27 @@ def stack(feats, mask=None):
         cols[k] = (x.where(mask) if mask is not None else x).stack(future_stack=True)
     df = pd.DataFrame(cols)
     return df.dropna(how='all')
+
+
+def extra_features(p, uni, mkt):
+    """Round 3 additions from the literature (Gu-Kelly-Xiu 2020, Jensen-Kelly-Pedersen 2023 factor zoo):
+    1-month reversal, MAX effect, Amihud illiquidity, idiosyncratic volatility, beta, industry momentum."""
+    c, v = p['c'], p['v']
+    ret = c.pct_change()
+    nret = mkt['nifty'].pct_change()
+    ex = ret.sub(nret, axis=0)
+    var_n = nret.rolling(60).var()
+    beta = ret.apply(lambda s: s.rolling(60).cov(nret)).div(var_n, axis=0)
+    raw = {
+        'rev_21': c / c.shift(21) - 1,
+        'max_21': ret.rolling(21).max(),
+        'amihud': (ret.abs() / (c * v)).rolling(21).mean(),
+        'ivol_60': ex.rolling(60).std(),
+        'beta_60': beta,
+        'mom_12_1_vs_ind': None,
+    }
+    ind = uni.set_index('sym')['industry'].reindex(c.columns)
+    m121 = c.shift(21) / c.shift(252) - 1
+    raw['ind_mom_12'] = m121.T.groupby(ind).transform('mean').T
+    raw['mom_12_1_vs_ind'] = m121 - raw['ind_mom_12']
+    return {k: xrank(x) for k, x in raw.items()}, raw

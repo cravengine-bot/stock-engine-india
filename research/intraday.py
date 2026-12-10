@@ -159,7 +159,7 @@ def main():
     g5 = opening(st, 560, 1)
     dates = p['c'].index
     prev = {d: dates[i - 1] for i, d in enumerate(dates) if i > 0}
-    def enrich(g):
+    def enrich(g, min_rvol=2):
         g['v20'] = g.groupby('sym').v.transform(lambda x: x.shift(1).rolling(20, min_periods=10).mean())
         g['rvol'] = g.v / g.v20
         g['pd'] = g.date.map(prev)
@@ -167,11 +167,12 @@ def main():
         g['atr'] = [atr.at[d, s] if s in atr.columns else np.nan for d, s in zip(g.pd, g.sym)]
         g['rank'] = [frank.at[d, s] if s in frank.columns else np.nan for d, s in zip(g.pd, g.sym)]
         g['nm'] = g.date.map(nmove)
-        g = g[(g.rvol >= 2) & g.atr.notna()]
+        g = g[(g.rvol >= min_rvol) & g.atr.notna()]
         g['side'] = np.where(g.c > g.o, 'L', np.where(g.c < g.o, 'S', ''))
         g = g[g.side != '']
         return g
 
+    g5z = enrich(g5.copy(), 1.0)
     g, g5 = enrich(g), enrich(g5)
     day_bars = {k: v for k, v in st.groupby(['sym', 'date'])}
     cost = cost_frac_intraday()
@@ -182,7 +183,11 @@ def main():
             bars = day_bars.get((r.sym, r.date))
             if bars is None:
                 continue
-            if plan in ('R', 'close'):
+            if plan in ('atr10', 'atr25'):
+                risk = (0.10 if plan == 'atr10' else 0.25) * r.atr
+                e = r.h if r.side == 'L' else r.l
+                s, t = (e - risk, None) if r.side == 'L' else (e + risk, None)
+            elif plan in ('R', 'close'):
                 risk = min(max(r.h - r.l, 0.15 * r.atr), 0.5 * r.atr)
                 k = 2 if plan == 'R' else None
                 if r.side == 'L':
@@ -228,11 +233,15 @@ def main():
     ok = ((g.side == 'L') & (g['rank'] >= 0.7) & (g.nm >= 0)) | ((g.side == 'S') & (g['rank'] <= 0.3) & (g.nm <= 0))
     b = g[ok].sort_values(['date', 'rvol'], ascending=[True, False]).groupby('date').head(TOPN_DAY)
     results, trades = {}, {}
+    z20 = g5z.sort_values(['date', 'rvol'], ascending=[True, False]).groupby('date').head(20)
     a5 = g5.sort_values(['date', 'rvol'], ascending=[True, False]).groupby('date').head(TOPN_DAY)
     runs = [('ORB_inplay', a, 'R', 570), ('ORB_inplay_rank', b, 'R', 570), ('OLD_like_930', a, 'pct', 570),
             # round 2 (pre-registered): hold to the close instead of a 2R target; sides separately; 5-minute range
             ('ORB15_close_both', a, 'close', 570), ('ORB15_close_long', a[a.side == 'L'], 'close', 570),
-            ('ORB15_close_short', a[a.side == 'S'], 'close', 570), ('ORB5_close_both', a5, 'close', 560)]
+            ('ORB15_close_short', a[a.side == 'S'], 'close', 570), ('ORB5_close_both', a5, 'close', 560),
+            # round 3: faithful to Zarattini, Barbon & Aziz (2024) 'stocks in play' ORB: 5-minute range, top 20 by
+            # relative volume (>= 1), stop 10% of ATR from entry (and a wider 25% version), hold to the close
+            ('ZBA_ORB5_atr10', z20, 'atr10', 560), ('ZBA_ORB5_atr25', z20, 'atr25', 560)]
     for name, cands, plan, sm in runs:
         t = run(cands, plan, sm)
         trades[name] = t
