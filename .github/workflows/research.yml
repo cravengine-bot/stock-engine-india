@@ -3,7 +3,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['research/**', '.github/workflows/research.yml']
+    paths: ['research/walkforward.py', 'research/swing2.py', 'research/intraday.py', 'research/features.py',
+            'research/sim.py', 'research/data.py', '.github/workflows/research.yml']
 permissions:
   contents: write
 concurrency: research
