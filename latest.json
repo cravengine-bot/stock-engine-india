@@ -1,0 +1,130 @@
+{
+ "generated_at": "2026-12-10T05:34:47+00:00",
+ "data_date": "2026-12-10",
+ "for_session": "2026-12-11",
+ "rebalance_day": false,
+ "market": {
+  "nifty": 25875.35,
+  "nifty_vs_200dma_pct": 7.78,
+  "breadth_pct": 39.03,
+  "vix": 14.32
+ },
+ "swing": {
+  "buy": [],
+  "sell": [],
+  "holdings": [],
+  "top20": [
+   {
+    "sym": "IGIL",
+    "rank": 1,
+    "industry": "Services"
+   },
+   {
+    "sym": "CASTROLIND",
+    "rank": 2,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "MANKIND",
+    "rank": 3,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "STARHEALTH",
+    "rank": 4,
+    "industry": "Financial Services"
+   },
+   {
+    "sym": "GLAXO",
+    "rank": 5,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "RAINBOW",
+    "rank": 6,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "ANTHEM",
+    "rank": 7,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "MARICO",
+    "rank": 8,
+    "industry": "Fast Moving Consumer Goods"
+   },
+   {
+    "sym": "AJANTPHARM",
+    "rank": 9,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "KPRMILL",
+    "rank": 10,
+    "industry": "Textiles"
+   },
+   {
+    "sym": "TORNTPHARM",
+    "rank": 11,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "DRREDDY",
+    "rank": 12,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "ADANIPORTS",
+    "rank": 13,
+    "industry": "Services"
+   },
+   {
+    "sym": "TRIDENT",
+    "rank": 14,
+    "industry": "Textiles"
+   },
+   {
+    "sym": "UNOMINDA",
+    "rank": 15,
+    "industry": "Automobile and Auto Components"
+   },
+   {
+    "sym": "PTCIL",
+    "rank": 16,
+    "industry": "Capital Goods"
+   },
+   {
+    "sym": "ONGC",
+    "rank": 17,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "COALINDIA",
+    "rank": 18,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "TECHM",
+    "rank": 19,
+    "industry": "Information Technology"
+   },
+   {
+    "sym": "INDIACEM",
+    "rank": 20,
+    "industry": "Construction Materials"
+   }
+  ],
+  "idle_slots": 10,
+  "idle_note": "Unused slots are kept in a Nifty 50 ETF (as in the backtest).",
+  "track_record": {}
+ },
+ "backtest": {
+  "source": "research/swing2.py, reports branch",
+  "unseen_2025_26_cagr_pct": 10.0,
+  "nifty_2025_26_cagr_pct": 4.67,
+  "dev_2017_24_cagr_pct": 20.45,
+  "max_drawdown_pct": -52.1
+ },
+ "disclaimer": "Model output for education, not investment advice. Backtests do not guarantee future returns."
+}
