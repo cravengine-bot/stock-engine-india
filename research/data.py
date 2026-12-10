@@ -95,6 +95,9 @@ if __name__ == '__main__':
     u = universe()
     u.to_csv(f'{OUT}/universe.csv', index=False)
     px = download(u.sym.tolist(), start)
+    now = pd.Timestamp.now(tz='Asia/Kolkata')
+    if now.hour * 60 + now.minute < 16 * 60:          # today's daily bar is still forming: drop it
+        px = px[px.date < now.normalize().tz_localize(None)]
     px.to_parquet(f'{OUT}/daily.parquet')
     index_data(start).to_parquet(f'{OUT}/index.parquet')
     print('stocks', px.sym.nunique(), 'rows', len(px), 'from', px.date.min(), 'to', px.date.max())
