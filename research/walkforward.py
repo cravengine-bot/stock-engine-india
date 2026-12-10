@@ -33,7 +33,7 @@ DATA = os.environ.get('DATA_DIR', 'data')
 OUT = os.environ.get('OUT_DIR', 'out')
 TEST_FROM = os.environ.get('TEST_FROM', '2017-01-01')
 EMBARGO = 20
-MIN_TURN = 2e8            # Rs 20 crore average daily turnover
+MIN_TURN = float(os.environ.get('MIN_TURN', 2e8))           # Rs 20 crore average daily turnover
 R_PLAN = {'kind': 'R', 'stop_atr': 2.0, 't1': 1.5, 't2': 3.0, 'hold': 10, 'chase_atr': 1.0, 'trail_atr': 2.0}
 OLD_PLAN = {'kind': 'pct', 'tgt_pct': 5, 'stop_pct': 8, 'hold': 15}
 OLD_PARAMS = dict(objective='binary', learning_rate=0.03, num_leaves=15, min_data_in_leaf=150, feature_fraction=0.8,

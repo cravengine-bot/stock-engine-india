@@ -22,14 +22,23 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r research/requirements.txt
+      - name: Restore cached 5-minute candles
+        uses: actions/cache@v4
+        with:
+          path: data/m5.parquet
+          key: m5-v1-${{ github.run_id }}
+          restore-keys: m5-v1-
       - name: Download data
         run: python research/data.py
       - name: Leak check on random-walk data
         run: |
-          NSYM=150 python research/make_synth.py /tmp/synth
+          NSYM=150 NMU=-0.00005 python research/make_synth.py /tmp/synth
           DATA_DIR=/tmp/synth OUT_DIR=out/synthetic python research/walkforward.py > out-synth.log
+          MIN_TURN=0 DATA_DIR=/tmp/synth OUT_DIR=out/synthetic PRED_DIR=/tmp/synth python research/swing2.py > out-synth2.log
       - name: Walk-forward on real data
         run: python research/walkforward.py | tee out/swing.log
+      - name: Round 2 swing (rank portfolio, 2025-26 holdout)
+        run: python research/swing2.py | tee out/swing2.log
       - name: Intraday walk-forward (needs the UPSTOX_TOKEN secret)
         if: env.UPSTOX_TOKEN != ''
         env:

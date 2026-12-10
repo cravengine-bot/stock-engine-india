@@ -34,6 +34,7 @@ OUT = os.environ.get('OUT_DIR', 'out')
 TOKEN = os.environ.get('UPSTOX_TOKEN', '')
 FROM = os.environ.get('I_FROM', '2023-01-01')
 TOPN_UNI, TOPN_DAY = 200, 5
+HOLDOUT = pd.Timestamp(os.environ.get('HOLDOUT', '2025-01-01'))
 
 
 def cost_frac_intraday():
@@ -116,19 +117,25 @@ def simulate(bars, side, entry, stop, target, start_m=570, last_entry_m=690, exi
             # same candle: if it also reaches the stop, count it as a loss
             if (sgn > 0 and b.l <= stop) or (sgn < 0 and b.h >= stop):
                 return sgn * (stop - px) / px, 'stop'
-            if (sgn > 0 and b.c >= target) or (sgn < 0 and b.c <= target):
+            if target is not None and ((sgn > 0 and b.c >= target) or (sgn < 0 and b.c <= target)):
                 return sgn * (target - px) / px, 'target'
             continue
         if (sgn > 0 and b.l <= stop) or (sgn < 0 and b.h >= stop):
             x = min(stop, b.o) if sgn > 0 else max(stop, b.o)
             return sgn * (x - px) / px, 'stop'
-        if (sgn > 0 and b.h >= target) or (sgn < 0 and b.l <= target):
+        if target is not None and ((sgn > 0 and b.h >= target) or (sgn < 0 and b.l <= target)):
             return sgn * (target - px) / px, 'target'
         if b.m >= exit_m:
             return sgn * (b.c - px) / px, 'time'
     if entered:
         return sgn * (bars.c.iloc[-1] - px) / px, 'time'
     return None
+
+
+def opening(st, end_m, nbars):
+    g = st[st.m < end_m].groupby(['sym', 'date']).agg(o=('o', 'first'), h=('h', 'max'), l=('l', 'min'), c=('c', 'last'),
+                                                       v=('v', 'sum'), n=('m', 'count'))
+    return g[g.n >= nbars].reset_index()
 
 
 def main():
@@ -148,41 +155,45 @@ def main():
     n15 = nifty[nifty.m < 570].groupby('date').agg(o=('o', 'first'), c=('c', 'last'))
     nmove = (n15.c / n15.o - 1)
     st = m5df[m5df.sym != 'NIFTY']
-    g = st[st.m < 570].groupby(['sym', 'date']).agg(o=('o', 'first'), h=('h', 'max'), l=('l', 'min'), c=('c', 'last'),
-                                                     v=('v', 'sum'), n=('m', 'count'))
-    g = g[g.n >= 3].reset_index()
-    g['v20'] = g.groupby('sym').v.transform(lambda x: x.shift(1).rolling(20, min_periods=10).mean())
-    g['rvol'] = g.v / g.v20
+    g = opening(st, 570, 3)
+    g5 = opening(st, 560, 1)
     dates = p['c'].index
     prev = {d: dates[i - 1] for i, d in enumerate(dates) if i > 0}
-    g['pd'] = g.date.map(prev)
-    g = g.dropna(subset=['rvol', 'pd'])
-    g['atr'] = [atr.at[d, s] if s in atr.columns else np.nan for d, s in zip(g.pd, g.sym)]
-    g['rank'] = [frank.at[d, s] if s in frank.columns else np.nan for d, s in zip(g.pd, g.sym)]
-    g['nm'] = g.date.map(nmove)
-    g = g[(g.rvol >= 2) & g.atr.notna()]
-    g['side'] = np.where(g.c > g.o, 'L', np.where(g.c < g.o, 'S', ''))
-    g = g[g.side != '']
+    def enrich(g):
+        g['v20'] = g.groupby('sym').v.transform(lambda x: x.shift(1).rolling(20, min_periods=10).mean())
+        g['rvol'] = g.v / g.v20
+        g['pd'] = g.date.map(prev)
+        g = g.dropna(subset=['rvol', 'pd'])
+        g['atr'] = [atr.at[d, s] if s in atr.columns else np.nan for d, s in zip(g.pd, g.sym)]
+        g['rank'] = [frank.at[d, s] if s in frank.columns else np.nan for d, s in zip(g.pd, g.sym)]
+        g['nm'] = g.date.map(nmove)
+        g = g[(g.rvol >= 2) & g.atr.notna()]
+        g['side'] = np.where(g.c > g.o, 'L', np.where(g.c < g.o, 'S', ''))
+        g = g[g.side != '']
+        return g
+
+    g, g5 = enrich(g), enrich(g5)
     day_bars = {k: v for k, v in st.groupby(['sym', 'date'])}
     cost = cost_frac_intraday()
 
-    def run(cands, plan):
+    def run(cands, plan, start_m=570):
         out = []
         for r in cands.itertuples():
             bars = day_bars.get((r.sym, r.date))
             if bars is None:
                 continue
-            if plan == 'R':
+            if plan in ('R', 'close'):
                 risk = min(max(r.h - r.l, 0.15 * r.atr), 0.5 * r.atr)
+                k = 2 if plan == 'R' else None
                 if r.side == 'L':
-                    e, s, t = r.h, r.h - risk, r.h + 2 * risk
+                    e, s, t = r.h, r.h - risk, (r.h + k * risk if k else None)
                 else:
-                    e, s, t = r.l, r.l + risk, r.l - 2 * risk
+                    e, s, t = r.l, r.l + risk, (r.l - k * risk if k else None)
             else:
                 if r.side != 'L':
                     continue
                 e = r.h; s, t = e * (1 - 0.0125), e * (1 + 0.0075); risk = e - s
-            res = simulate(bars, r.side, e, s, t)
+            res = simulate(bars, r.side, e, s, t, start_m=start_m)
             if res is None:
                 continue
             gross, why = res
@@ -191,6 +202,12 @@ def main():
         return pd.DataFrame(out)
 
     def summary(t):
+        out = {'full': summary1(t)}
+        if not t.empty:
+            out['dev'] = summary1(t[t.date < HOLDOUT]); out['holdout'] = summary1(t[t.date >= HOLDOUT])
+        return out
+
+    def summary1(t):
         if t.empty:
             return {'trades': 0}
         daily = t.groupby('date').net.mean()            # equal capital split across the day's trades
@@ -211,11 +228,16 @@ def main():
     ok = ((g.side == 'L') & (g['rank'] >= 0.7) & (g.nm >= 0)) | ((g.side == 'S') & (g['rank'] <= 0.3) & (g.nm <= 0))
     b = g[ok].sort_values(['date', 'rvol'], ascending=[True, False]).groupby('date').head(TOPN_DAY)
     results, trades = {}, {}
-    for name, cands, plan in [('ORB_inplay', a, 'R'), ('ORB_inplay_rank', b, 'R'), ('OLD_like_930', a, 'pct')]:
-        t = run(cands, plan)
+    a5 = g5.sort_values(['date', 'rvol'], ascending=[True, False]).groupby('date').head(TOPN_DAY)
+    runs = [('ORB_inplay', a, 'R', 570), ('ORB_inplay_rank', b, 'R', 570), ('OLD_like_930', a, 'pct', 570),
+            # round 2 (pre-registered): hold to the close instead of a 2R target; sides separately; 5-minute range
+            ('ORB15_close_both', a, 'close', 570), ('ORB15_close_long', a[a.side == 'L'], 'close', 570),
+            ('ORB15_close_short', a[a.side == 'S'], 'close', 570), ('ORB5_close_both', a5, 'close', 560)]
+    for name, cands, plan, sm in runs:
+        t = run(cands, plan, sm)
         trades[name] = t
         results[name] = summary(t)
-        print(name, results[name], flush=True)
+        print(name, json.dumps(results[name]), flush=True)
     meta = {'from': str(st.date.min().date()), 'to': str(st.date.max().date()), 'stocks': int(st.sym.nunique()),
             'cost_round_trip_pct': round(100 * cost, 3)}
     json.dump({'meta': meta, 'results': results}, open(f'{OUT}/intraday-report.json', 'w'), indent=1, default=str)
