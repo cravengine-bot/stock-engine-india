@@ -1,61 +1,270 @@
 {
- "generated_at": "2026-12-10T15:15:54+00:00",
- "data_date": "2026-12-10",
- "for_session": "2026-12-11",
- "rebalance_day": false,
+ "generated_at": "2026-12-11T15:06:34+00:00",
+ "data_date": "2026-12-11",
+ "for_session": "2026-12-14",
+ "rebalance_day": true,
  "market": {
-  "nifty": 25719.45,
-  "nifty_vs_200dma_pct": 7.13,
-  "breadth_pct": 58.23,
-  "vix": 14.52
+  "nifty": 25921.8,
+  "nifty_vs_200dma_pct": 7.97,
+  "breadth_pct": 59.7,
+  "vix": 14.85
  },
  "swing": {
-  "buy": [],
+  "buy": [
+   {
+    "sym": "IGIL",
+    "industry": "Services",
+    "rank": 1,
+    "close": 474.6,
+    "atr": 22.05,
+    "entry": {
+     "type": "next open",
+     "max_price": 485.62,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 408.45,
+    "risk_pct": 13.94,
+    "targets": {
+     "t1": 573.82,
+     "t2": 673.04,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 81.05,
+    "why": {
+     "mom_6_1": 20.12,
+     "mom_3": 49.2,
+     "hi52": -6.46,
+     "vs_sec": 47.65
+    }
+   },
+   {
+    "sym": "ANANDRATHI",
+    "industry": "Financial Services",
+    "rank": 2,
+    "close": 2440.0,
+    "atr": 32.7,
+    "entry": {
+     "type": "next open",
+     "max_price": 2456.35,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 2341.91,
+    "risk_pct": 4.02,
+    "targets": {
+     "t1": 2587.14,
+     "t2": 2734.28,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 54.1,
+    "why": {
+     "mom_6_1": 37.53,
+     "mom_3": 9.65,
+     "hi52": -1.55,
+     "vs_sec": 11.66
+    }
+   },
+   {
+    "sym": "PETRONET",
+    "industry": "Oil Gas & Consumable Fuels",
+    "rank": 3,
+    "close": 345.0,
+    "atr": 7.65,
+    "entry": {
+     "type": "next open",
+     "max_price": 348.82,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 322.05,
+    "risk_pct": 6.65,
+    "targets": {
+     "t1": 379.42,
+     "t2": 413.84,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 107.76,
+    "why": {
+     "mom_6_1": 27.15,
+     "mom_3": 23.44,
+     "hi52": -2.38,
+     "vs_sec": 22.34
+    }
+   },
+   {
+    "sym": "VIJAYA",
+    "industry": "Healthcare",
+    "rank": 4,
+    "close": 1611.6,
+    "atr": 55.4,
+    "entry": {
+     "type": "next open",
+     "max_price": 1639.3,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 1445.4,
+    "risk_pct": 10.31,
+    "targets": {
+     "t1": 1860.9,
+     "t2": 2110.19,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 38.16,
+    "why": {
+     "mom_6_1": 12.29,
+     "mom_3": 7.37,
+     "hi52": null,
+     "vs_sec": 1.58
+    }
+   },
+   {
+    "sym": "CASTROLIND",
+    "industry": "Oil Gas & Consumable Fuels",
+    "rank": 5,
+    "close": 193.49,
+    "atr": 2.43,
+    "entry": {
+     "type": "next open",
+     "max_price": 194.71,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 186.19,
+    "risk_pct": 3.77,
+    "targets": {
+     "t1": 204.44,
+     "t2": 215.4,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 27.06,
+    "why": {
+     "mom_6_1": 8.32,
+     "mom_3": 2.13,
+     "hi52": -4.87,
+     "vs_sec": 1.03
+    }
+   },
+   {
+    "sym": "TECHM",
+    "industry": "Information Technology",
+    "rank": 6,
+    "close": 955.5,
+    "atr": 27.99,
+    "entry": {
+     "type": "next open",
+     "max_price": 969.5,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 871.52,
+    "risk_pct": 8.79,
+    "targets": {
+     "t1": 1081.47,
+     "t2": 1207.44,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 488.46,
+    "why": {
+     "mom_6_1": 25.1,
+     "mom_3": 23.59,
+     "hi52": -1.78,
+     "vs_sec": 15.79
+    }
+   },
+   {
+    "sym": "GRAPHITE",
+    "industry": "Capital Goods",
+    "rank": 7,
+    "close": 816.55,
+    "atr": 23.41,
+    "entry": {
+     "type": "next open",
+     "max_price": 828.25,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 746.32,
+    "risk_pct": 8.6,
+    "targets": {
+     "t1": 921.89,
+     "t2": 1027.23,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 53.07,
+    "why": {
+     "mom_6_1": 22.75,
+     "mom_3": 11.21,
+     "hi52": -6.61,
+     "vs_sec": 19.3
+    }
+   },
+   {
+    "sym": "MANKIND",
+    "industry": "Healthcare",
+    "rank": 8,
+    "close": 2744.4,
+    "atr": 55.33,
+    "entry": {
+     "type": "next open",
+     "max_price": 2772.06,
+     "note": "Buy at the open; skip if it opens above max_price (do not chase a gap)."
+    },
+    "stop": 2578.42,
+    "risk_pct": 6.05,
+    "targets": {
+     "t1": 2993.37,
+     "t2": 3242.34,
+     "note": "Reference levels only. The tested exit is: sell when the stock leaves the top 50 (checked every Friday) or closes below the stop."
+    },
+    "turnover_cr": 109.38,
+    "why": {
+     "mom_6_1": 11.94,
+     "mom_3": 18.86,
+     "hi52": -1.62,
+     "vs_sec": 13.07
+    }
+   }
+  ],
   "sell": [],
   "holdings": [],
   "top20": [
    {
-    "sym": "CASTROLIND",
-    "rank": 1,
-    "industry": "Oil Gas & Consumable Fuels"
-   },
-   {
-    "sym": "MANKIND",
-    "rank": 2,
-    "industry": "Healthcare"
-   },
-   {
     "sym": "IGIL",
-    "rank": 3,
+    "rank": 1,
     "industry": "Services"
    },
    {
+    "sym": "ANANDRATHI",
+    "rank": 2,
+    "industry": "Financial Services"
+   },
+   {
     "sym": "PETRONET",
-    "rank": 4,
+    "rank": 3,
     "industry": "Oil Gas & Consumable Fuels"
    },
    {
     "sym": "VIJAYA",
-    "rank": 5,
+    "rank": 4,
     "industry": "Healthcare"
    },
    {
-    "sym": "ANANDRATHI",
-    "rank": 6,
-    "industry": "Financial Services"
+    "sym": "CASTROLIND",
+    "rank": 5,
+    "industry": "Oil Gas & Consumable Fuels"
    },
    {
-    "sym": "GESHIP",
-    "rank": 7,
-    "industry": "Services"
+    "sym": "TECHM",
+    "rank": 6,
+    "industry": "Information Technology"
    },
    {
     "sym": "GRAPHITE",
-    "rank": 8,
+    "rank": 7,
     "industry": "Capital Goods"
    },
    {
-    "sym": "DRREDDY",
+    "sym": "MANKIND",
+    "rank": 8,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "GLENMARK",
     "rank": 9,
     "industry": "Healthcare"
    },
@@ -65,57 +274,57 @@
     "industry": "Healthcare"
    },
    {
-    "sym": "PVRINOX",
+    "sym": "DRREDDY",
     "rank": 11,
-    "industry": "Media Entertainment & Publication"
-   },
-   {
-    "sym": "PHOENIXLTD",
-    "rank": 12,
-    "industry": "Realty"
-   },
-   {
-    "sym": "EMCURE",
-    "rank": 13,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "UNOMINDA",
-    "rank": 14,
-    "industry": "Automobile and Auto Components"
-   },
-   {
-    "sym": "ADANIPORTS",
-    "rank": 15,
-    "industry": "Services"
-   },
-   {
-    "sym": "RAINBOW",
-    "rank": 16,
     "industry": "Healthcare"
    },
    {
     "sym": "COALINDIA",
-    "rank": 17,
+    "rank": 12,
     "industry": "Oil Gas & Consumable Fuels"
    },
    {
-    "sym": "AJANTPHARM",
+    "sym": "ACUTAAS",
+    "rank": 13,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "ZFCVINDIA",
+    "rank": 14,
+    "industry": "Automobile and Auto Components"
+   },
+   {
+    "sym": "LT",
+    "rank": 14,
+    "industry": "Construction"
+   },
+   {
+    "sym": "OFSS",
+    "rank": 16,
+    "industry": "Information Technology"
+   },
+   {
+    "sym": "ADANIPORTS",
+    "rank": 17,
+    "industry": "Services"
+   },
+   {
+    "sym": "AUROPHARMA",
     "rank": 18,
     "industry": "Healthcare"
    },
    {
-    "sym": "TORNTPHARM",
+    "sym": "CYIENT",
     "rank": 19,
-    "industry": "Healthcare"
+    "industry": "Information Technology"
    },
    {
-    "sym": "MEDANTA",
+    "sym": "CRAFTSMAN",
     "rank": 20,
-    "industry": "Healthcare"
+    "industry": "Automobile and Auto Components"
    }
   ],
-  "idle_slots": 10,
+  "idle_slots": 2,
   "idle_note": "Unused slots are kept in a Nifty 50 ETF (as in the backtest).",
   "track_record": {}
  },

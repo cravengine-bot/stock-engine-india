@@ -1,7 +1,40 @@
 {
  "holdings": {},
  "closed": [],
- "pending": {},
+ "pending": {
+  "IGIL": {
+   "side": "BUY",
+   "atr": 22.049041918022503
+  },
+  "ANANDRATHI": {
+   "side": "BUY",
+   "atr": 32.69811672626149
+  },
+  "PETRONET": {
+   "side": "BUY",
+   "atr": 7.648634707322181
+  },
+  "VIJAYA": {
+   "side": "BUY",
+   "atr": 55.39914234135851
+  },
+  "CASTROLIND": {
+   "side": "BUY",
+   "atr": 2.433987929496032
+  },
+  "TECHM": {
+   "side": "BUY",
+   "atr": 27.993132138121457
+  },
+  "GRAPHITE": {
+   "side": "BUY",
+   "atr": 23.408558644394155
+  },
+  "MANKIND": {
+   "side": "BUY",
+   "atr": 55.32703851999765
+  }
+ },
  "started": "2026-12-10",
- "last_run": "2026-12-10"
+ "last_run": "2026-12-11"
 }

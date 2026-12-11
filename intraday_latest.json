@@ -4,5 +4,6 @@
  "status": "PAPER ONLY - not proven",
  "plans": [],
  "why_paper": "In 2023-2026 backtests after costs, no intraday rule had a reliable edge on unseen data (this rule: +0.04% a trade on 2025-26, about break-even). Tracked live before any real money.",
- "record": {}
+ "record": {},
+ "settled": true
 }
