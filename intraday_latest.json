@@ -1,9 +1,15 @@
 {
- "generated_at": "2026-12-11T05:39:01+00:00",
- "session": "2026-12-11",
+ "generated_at": "2026-12-14T05:50:55+00:00",
+ "session": "2026-12-14",
  "status": "PAPER ONLY - not proven",
  "plans": [],
  "why_paper": "In 2023-2026 backtests after costs, no intraday rule had a reliable edge on unseen data (this rule: +0.04% a trade on 2025-26, about break-even). Tracked live before any real money.",
- "record": {},
- "settled": true
+ "record": {
+  "trades": 0,
+  "sum_net_pct": 0.0,
+  "wins": 0,
+  "since": "2026-12-11",
+  "avg_net_pct": null,
+  "win_rate": null
+ }
 }
