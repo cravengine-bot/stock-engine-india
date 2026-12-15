@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T15:25:13+00:00",
- "data_date": "2026-12-14",
- "for_session": "2026-12-15",
+ "generated_at": "2026-12-15T15:10:14+00:00",
+ "data_date": "2026-12-15",
+ "for_session": "2026-12-16",
  "rebalance_day": false,
  "market": {
-  "nifty": 25931.5,
-  "nifty_vs_200dma_pct": 8.01,
-  "breadth_pct": 60.13,
-  "vix": 14.97
+  "nifty": 25900.6,
+  "nifty_vs_200dma_pct": 7.87,
+  "breadth_pct": 58.44,
+  "vix": 14.24
  },
  "swing": {
   "buy": [],
@@ -18,10 +18,10 @@
     "industry": "Services",
     "entry": 474.85,
     "entry_date": "2026-12-14",
-    "close": 462.45,
-    "pnl_pct": -2.61,
+    "close": 467.65,
+    "pnl_pct": -1.52,
     "stop": 408.7,
-    "rank": 8,
+    "rank": 43,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -30,10 +30,10 @@
     "industry": "Financial Services",
     "entry": 2446.5,
     "entry_date": "2026-12-14",
-    "close": 2440.0,
-    "pnl_pct": -0.27,
+    "close": 2414.4,
+    "pnl_pct": -1.31,
     "stop": 2348.41,
-    "rank": 3,
+    "rank": 20,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -42,10 +42,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 346.8,
     "entry_date": "2026-12-14",
-    "close": 347.95,
-    "pnl_pct": 0.33,
+    "close": 330.9,
+    "pnl_pct": -4.58,
     "stop": 323.85,
-    "rank": 52,
+    "rank": 2,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -54,8 +54,8 @@
     "industry": "Healthcare",
     "entry": 1620.3,
     "entry_date": "2026-12-14",
-    "close": 1632.3,
-    "pnl_pct": 0.74,
+    "close": 1585.4,
+    "pnl_pct": -2.15,
     "stop": 1454.1,
     "rank": 5,
     "action": "HOLD",
@@ -66,10 +66,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 193.52,
     "entry_date": "2026-12-14",
-    "close": 192.18,
-    "pnl_pct": -0.69,
+    "close": 190.85,
+    "pnl_pct": -1.38,
     "stop": 186.22,
-    "rank": 1,
+    "rank": 4,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -78,10 +78,10 @@
     "industry": "Information Technology",
     "entry": 954.0,
     "entry_date": "2026-12-14",
-    "close": 949.0,
-    "pnl_pct": -0.52,
+    "close": 958.35,
+    "pnl_pct": 0.46,
     "stop": 870.02,
-    "rank": 2,
+    "rank": 1,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -90,10 +90,10 @@
     "industry": "Capital Goods",
     "entry": 820.15,
     "entry_date": "2026-12-14",
-    "close": 796.2,
-    "pnl_pct": -2.92,
+    "close": 776.15,
+    "pnl_pct": -5.36,
     "stop": 749.92,
-    "rank": 79,
+    "rank": 171,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -102,34 +102,34 @@
     "industry": "Healthcare",
     "entry": 2757.9,
     "entry_date": "2026-12-14",
-    "close": 2805.0,
-    "pnl_pct": 1.71,
+    "close": 2822.1,
+    "pnl_pct": 2.33,
     "stop": 2591.92,
-    "rank": 35,
+    "rank": 12,
     "action": "HOLD",
     "sell_reason": null
    }
   ],
   "top20": [
    {
-    "sym": "CASTROLIND",
-    "rank": 1,
-    "industry": "Oil Gas & Consumable Fuels"
-   },
-   {
     "sym": "TECHM",
-    "rank": 2,
+    "rank": 1,
     "industry": "Information Technology"
    },
    {
-    "sym": "ANANDRATHI",
-    "rank": 3,
-    "industry": "Financial Services"
+    "sym": "PETRONET",
+    "rank": 2,
+    "industry": "Oil Gas & Consumable Fuels"
    },
    {
-    "sym": "GESHIP",
+    "sym": "ANURAS",
+    "rank": 3,
+    "industry": "Chemicals"
+   },
+   {
+    "sym": "CASTROLIND",
     "rank": 4,
-    "industry": "Services"
+    "industry": "Oil Gas & Consumable Fuels"
    },
    {
     "sym": "VIJAYA",
@@ -137,37 +137,37 @@
     "industry": "Healthcare"
    },
    {
-    "sym": "PRIVISCL",
+    "sym": "IGL",
     "rank": 6,
-    "industry": "Chemicals"
-   },
-   {
-    "sym": "COALINDIA",
-    "rank": 7,
     "industry": "Oil Gas & Consumable Fuels"
    },
    {
-    "sym": "IGIL",
+    "sym": "DRREDDY",
+    "rank": 7,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "ENDURANCE",
     "rank": 8,
-    "industry": "Services"
+    "industry": "Automobile and Auto Components"
    },
    {
-    "sym": "DEVYANI",
-    "rank": 9,
-    "industry": "Consumer Services"
+    "sym": "SHYAMMETL",
+    "rank": 8,
+    "industry": "Capital Goods"
    },
    {
-    "sym": "IKS",
+    "sym": "ASTERDM",
     "rank": 10,
-    "industry": "Information Technology"
+    "industry": "Healthcare"
    },
    {
     "sym": "JSWSTEEL",
-    "rank": 11,
+    "rank": 10,
     "industry": "Metals & Mining"
    },
    {
-    "sym": "ANTHEM",
+    "sym": "MANKIND",
     "rank": 12,
     "industry": "Healthcare"
    },
@@ -177,39 +177,39 @@
     "industry": "Automobile and Auto Components"
    },
    {
-    "sym": "ADANIPORTS",
+    "sym": "STARHEALTH",
     "rank": 14,
-    "industry": "Services"
-   },
-   {
-    "sym": "RAINBOW",
-    "rank": 15,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "ENDURANCE",
-    "rank": 16,
-    "industry": "Automobile and Auto Components"
-   },
-   {
-    "sym": "FORCEMOT",
-    "rank": 17,
-    "industry": "Automobile and Auto Components"
-   },
-   {
-    "sym": "360ONE",
-    "rank": 18,
     "industry": "Financial Services"
    },
    {
-    "sym": "DRREDDY",
-    "rank": 19,
+    "sym": "PRIVISCL",
+    "rank": 15,
+    "industry": "Chemicals"
+   },
+   {
+    "sym": "COALINDIA",
+    "rank": 16,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "RAINBOW",
+    "rank": 17,
     "industry": "Healthcare"
    },
    {
-    "sym": "ACUTAAS",
-    "rank": 20,
+    "sym": "GRANULES",
+    "rank": 18,
     "industry": "Healthcare"
+   },
+   {
+    "sym": "MARICO",
+    "rank": 19,
+    "industry": "Fast Moving Consumer Goods"
+   },
+   {
+    "sym": "ANANDRATHI",
+    "rank": 20,
+    "industry": "Financial Services"
    }
   ],
   "idle_slots": 2,
