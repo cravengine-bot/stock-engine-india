@@ -50,7 +50,24 @@
   }
  },
  "closed": [],
- "pending": {},
+ "pending": {
+  "IGIL": {
+   "side": "SELL",
+   "reason": "rank"
+  },
+  "ANANDRATHI": {
+   "side": "SELL",
+   "reason": "rank"
+  },
+  "TECHM": {
+   "side": "SELL",
+   "reason": "rank"
+  },
+  "GRAPHITE": {
+   "side": "SELL",
+   "reason": "rank"
+  }
+ },
  "started": "2026-12-10",
- "last_run": "2026-12-17"
+ "last_run": "2026-12-18"
 }
