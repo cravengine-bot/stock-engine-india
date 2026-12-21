@@ -1,17 +1,5 @@
 {
  "holdings": {
-  "IGIL": {
-   "entry": 474.8500061035156,
-   "entry_date": "2026-12-14",
-   "stop": 408.70288034944815,
-   "atr": 22.049041918022503
-  },
-  "ANANDRATHI": {
-   "entry": 2446.5,
-   "entry_date": "2026-12-14",
-   "stop": 2348.4056498212153,
-   "atr": 32.69811672626149
-  },
   "PETRONET": {
    "entry": 346.79998779296875,
    "entry_date": "2026-12-14",
@@ -30,18 +18,6 @@
    "stop": 186.21804048397286,
    "atr": 2.433987929496032
   },
-  "TECHM": {
-   "entry": 954.0,
-   "entry_date": "2026-12-14",
-   "stop": 870.0206035856356,
-   "atr": 27.993132138121457
-  },
-  "GRAPHITE": {
-   "entry": 820.1500244140625,
-   "entry_date": "2026-12-14",
-   "stop": 749.9243484808801,
-   "atr": 23.408558644394155
-  },
   "MANKIND": {
    "entry": 2757.89990234375,
    "entry_date": "2026-12-14",
@@ -49,25 +25,53 @@
    "atr": 55.32703851999765
   }
  },
- "closed": [],
- "pending": {
-  "IGIL": {
-   "side": "SELL",
-   "reason": "rank"
+ "closed": [
+  {
+   "sym": "IGIL",
+   "entry": 474.8500061035156,
+   "entry_date": "2026-12-14",
+   "stop": 408.70288034944815,
+   "atr": 22.049041918022503,
+   "exit": 456.0,
+   "exit_date": "2026-12-21",
+   "reason": "rank",
+   "net_pct": -4.46
   },
-  "ANANDRATHI": {
-   "side": "SELL",
-   "reason": "rank"
+  {
+   "sym": "ANANDRATHI",
+   "entry": 2446.5,
+   "entry_date": "2026-12-14",
+   "stop": 2348.4056498212153,
+   "atr": 32.69811672626149,
+   "exit": 2540.5,
+   "exit_date": "2026-12-21",
+   "reason": "rank",
+   "net_pct": 3.35
   },
-  "TECHM": {
-   "side": "SELL",
-   "reason": "rank"
+  {
+   "sym": "TECHM",
+   "entry": 954.0,
+   "entry_date": "2026-12-14",
+   "stop": 870.0206035856356,
+   "atr": 27.993132138121457,
+   "exit": 955.9500122070312,
+   "exit_date": "2026-12-21",
+   "reason": "rank",
+   "net_pct": -0.18
   },
-  "GRAPHITE": {
-   "side": "SELL",
-   "reason": "rank"
+  {
+   "sym": "GRAPHITE",
+   "entry": 820.1500244140625,
+   "entry_date": "2026-12-14",
+   "stop": 749.9243484808801,
+   "atr": 23.408558644394155,
+   "exit": 865.0,
+   "exit_date": "2026-12-21",
+   "reason": "rank",
+   "net_pct": 4.98
   }
- },
+ ],
+ "pending": {},
  "started": "2026-12-10",
- "last_run": "2026-12-18"
+ "last_run": "2026-12-21"
 }
