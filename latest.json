@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T14:21:45+00:00",
- "data_date": "2026-12-21",
- "for_session": "2026-12-22",
+ "generated_at": "2026-12-22T14:19:29+00:00",
+ "data_date": "2026-12-22",
+ "for_session": "2026-12-23",
  "rebalance_day": false,
  "market": {
-  "nifty": 25562.55,
-  "nifty_vs_200dma_pct": 6.45,
-  "breadth_pct": 50.95,
-  "vix": 13.61
+  "nifty": 25465.2,
+  "nifty_vs_200dma_pct": 6.05,
+  "breadth_pct": 46.62,
+  "vix": 13.38
  },
  "swing": {
   "buy": [],
@@ -18,10 +18,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 346.8,
     "entry_date": "2026-12-14",
-    "close": 332.5,
-    "pnl_pct": -4.12,
+    "close": 337.5,
+    "pnl_pct": -2.68,
     "stop": 323.85,
-    "rank": 8,
+    "rank": 38,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -30,10 +30,10 @@
     "industry": "Healthcare",
     "entry": 1620.3,
     "entry_date": "2026-12-14",
-    "close": 1542.6,
-    "pnl_pct": -4.8,
+    "close": 1567.2,
+    "pnl_pct": -3.28,
     "stop": 1454.1,
-    "rank": 6,
+    "rank": 59,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -42,10 +42,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 193.52,
     "entry_date": "2026-12-14",
-    "close": 191.01,
-    "pnl_pct": -1.3,
+    "close": 189.96,
+    "pnl_pct": -1.84,
     "stop": 186.22,
-    "rank": 9,
+    "rank": 3,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -54,8 +54,8 @@
     "industry": "Healthcare",
     "entry": 2757.9,
     "entry_date": "2026-12-14",
-    "close": 2796.6,
-    "pnl_pct": 1.4,
+    "close": 2791.8,
+    "pnl_pct": 1.23,
     "stop": 2591.92,
     "rank": 1,
     "action": "HOLD",
@@ -69,97 +69,97 @@
     "industry": "Healthcare"
    },
    {
-    "sym": "AJANTPHARM",
+    "sym": "TECHM",
     "rank": 2,
-    "industry": "Healthcare"
+    "industry": "Information Technology"
    },
    {
-    "sym": "GLAND",
+    "sym": "PHOENIXLTD",
     "rank": 3,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "KIMS",
-    "rank": 4,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "EMCURE",
-    "rank": 5,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "VIJAYA",
-    "rank": 6,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "LALPATHLAB",
-    "rank": 7,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "PETRONET",
-    "rank": 8,
-    "industry": "Oil Gas & Consumable Fuels"
+    "industry": "Realty"
    },
    {
     "sym": "CASTROLIND",
-    "rank": 9,
+    "rank": 3,
     "industry": "Oil Gas & Consumable Fuels"
    },
    {
-    "sym": "TORNTPHARM",
+    "sym": "FORCEMOT",
+    "rank": 5,
+    "industry": "Automobile and Auto Components"
+   },
+   {
+    "sym": "SCHNEIDER",
+    "rank": 6,
+    "industry": "Capital Goods"
+   },
+   {
+    "sym": "BOSCHLTD",
+    "rank": 7,
+    "industry": "Automobile and Auto Components"
+   },
+   {
+    "sym": "IOB",
+    "rank": 8,
+    "industry": "Financial Services"
+   },
+   {
+    "sym": "SHRIPISTON",
+    "rank": 9,
+    "industry": "Automobile and Auto Components"
+   },
+   {
+    "sym": "DELHIVERY",
     "rank": 10,
-    "industry": "Healthcare"
+    "industry": "Services"
    },
    {
-    "sym": "NEULANDLAB",
+    "sym": "PRIVISCL",
     "rank": 11,
-    "industry": "Healthcare"
+    "industry": "Chemicals"
    },
    {
-    "sym": "WOCKPHARMA",
+    "sym": "SHYAMMETL",
     "rank": 12,
-    "industry": "Healthcare"
+    "industry": "Capital Goods"
    },
    {
-    "sym": "DRREDDY",
+    "sym": "AJANTPHARM",
     "rank": 13,
     "industry": "Healthcare"
    },
    {
-    "sym": "ANTHEM",
+    "sym": "AEGISVOPAK",
     "rank": 14,
-    "industry": "Healthcare"
+    "industry": "Oil Gas & Consumable Fuels"
    },
    {
-    "sym": "FORCEMOT",
+    "sym": "SUNPHARMA",
     "rank": 15,
-    "industry": "Automobile and Auto Components"
-   },
-   {
-    "sym": "RAINBOW",
-    "rank": 16,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "ZYDUSLIFE",
-    "rank": 17,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "ANURAS",
-    "rank": 17,
-    "industry": "Chemicals"
-   },
-   {
-    "sym": "APOLLOHOSP",
-    "rank": 19,
     "industry": "Healthcare"
    },
    {
     "sym": "GRANULES",
+    "rank": 16,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "360ONE",
+    "rank": 17,
+    "industry": "Financial Services"
+   },
+   {
+    "sym": "MARICO",
+    "rank": 18,
+    "industry": "Fast Moving Consumer Goods"
+   },
+   {
+    "sym": "LT",
+    "rank": 19,
+    "industry": "Construction"
+   },
+   {
+    "sym": "EMCURE",
     "rank": 20,
     "industry": "Healthcare"
    }
