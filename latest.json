@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T14:26:28+00:00",
- "data_date": "2026-12-28",
- "for_session": "2026-12-29",
+ "generated_at": "2026-12-30T20:22:31+00:00",
+ "data_date": "2026-12-29",
+ "for_session": "2026-12-30",
  "rebalance_day": false,
  "market": {
-  "nifty": 25390.65,
-  "nifty_vs_200dma_pct": 5.7,
-  "breadth_pct": 44.0,
-  "vix": 12.94
+  "nifty": 25274.85,
+  "nifty_vs_200dma_pct": 5.21,
+  "breadth_pct": 41.72,
+  "vix": 13.1
  },
  "swing": {
   "buy": [],
@@ -18,10 +18,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 346.8,
     "entry_date": "2026-12-14",
-    "close": 344.8,
-    "pnl_pct": -0.58,
+    "close": 343.15,
+    "pnl_pct": -1.05,
     "stop": 323.85,
-    "rank": 47,
+    "rank": 107,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -30,8 +30,8 @@
     "industry": "Healthcare",
     "entry": 1620.3,
     "entry_date": "2026-12-14",
-    "close": 1568.8,
-    "pnl_pct": -3.18,
+    "close": 1557.1,
+    "pnl_pct": -3.9,
     "stop": 1454.1,
     "rank": null,
     "action": "HOLD",
@@ -42,10 +42,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 193.52,
     "entry_date": "2026-12-14",
-    "close": 189.67,
-    "pnl_pct": -1.99,
+    "close": 189.69,
+    "pnl_pct": -1.98,
     "stop": 186.22,
-    "rank": 18,
+    "rank": 9,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -54,19 +54,19 @@
     "industry": "Healthcare",
     "entry": 2757.9,
     "entry_date": "2026-12-14",
-    "close": 2840.8,
-    "pnl_pct": 3.01,
+    "close": 2828.0,
+    "pnl_pct": 2.54,
     "stop": 2591.92,
-    "rank": 34,
+    "rank": 27,
     "action": "HOLD",
     "sell_reason": null
    }
   ],
   "top20": [
    {
-    "sym": "EMCURE",
+    "sym": "PRIVISCL",
     "rank": 1,
-    "industry": "Healthcare"
+    "industry": "Chemicals"
    },
    {
     "sym": "WOCKPHARMA",
@@ -79,12 +79,12 @@
     "industry": "Healthcare"
    },
    {
-    "sym": "IPCALAB",
+    "sym": "EMBASSY",
     "rank": 4,
-    "industry": "Healthcare"
+    "industry": "Realty"
    },
    {
-    "sym": "GLAND",
+    "sym": "GRANULES",
     "rank": 5,
     "industry": "Healthcare"
    },
@@ -94,74 +94,74 @@
     "industry": "Healthcare"
    },
    {
-    "sym": "SUNPHARMA",
+    "sym": "GLAND",
     "rank": 7,
     "industry": "Healthcare"
    },
    {
-    "sym": "TORNTPHARM",
+    "sym": "KIMS",
     "rank": 8,
     "industry": "Healthcare"
    },
    {
-    "sym": "DRREDDY",
+    "sym": "CASTROLIND",
     "rank": 9,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "IPCALAB",
+    "rank": 10,
     "industry": "Healthcare"
    },
    {
-    "sym": "ZYDUSLIFE",
-    "rank": 9,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "ASTERDM",
+    "sym": "SUNPHARMA",
     "rank": 11,
     "industry": "Healthcare"
    },
    {
-    "sym": "GRANULES",
+    "sym": "ANANDRATHI",
     "rank": 12,
-    "industry": "Healthcare"
+    "industry": "Financial Services"
    },
    {
-    "sym": "ANTHEM",
+    "sym": "AUROPHARMA",
     "rank": 13,
     "industry": "Healthcare"
    },
    {
-    "sym": "PRIVISCL",
+    "sym": "AJANTPHARM",
     "rank": 14,
-    "industry": "Chemicals"
+    "industry": "Healthcare"
    },
    {
-    "sym": "GLENMARK",
+    "sym": "ZYDUSLIFE",
     "rank": 15,
     "industry": "Healthcare"
    },
    {
-    "sym": "NH",
-    "rank": 16,
-    "industry": "Healthcare"
+    "sym": "LT",
+    "rank": 15,
+    "industry": "Construction"
    },
    {
-    "sym": "AUROPHARMA",
+    "sym": "TORNTPHARM",
     "rank": 17,
     "industry": "Healthcare"
    },
    {
-    "sym": "CASTROLIND",
+    "sym": "EMCURE",
     "rank": 18,
-    "industry": "Oil Gas & Consumable Fuels"
-   },
-   {
-    "sym": "MAXHEALTH",
-    "rank": 19,
     "industry": "Healthcare"
    },
    {
-    "sym": "ANANDRATHI",
+    "sym": "PTCIL",
+    "rank": 19,
+    "industry": "Capital Goods"
+   },
+   {
+    "sym": "BIOCON",
     "rank": 20,
-    "industry": "Financial Services"
+    "industry": "Healthcare"
    }
   ],
   "idle_slots": 6,
