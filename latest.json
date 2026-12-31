@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T20:22:31+00:00",
- "data_date": "2026-12-29",
- "for_session": "2026-12-30",
+ "generated_at": "2026-12-31T20:39:21+00:00",
+ "data_date": "2026-12-30",
+ "for_session": "2026-12-31",
  "rebalance_day": false,
  "market": {
-  "nifty": 25274.85,
-  "nifty_vs_200dma_pct": 5.21,
-  "breadth_pct": 41.72,
-  "vix": 13.1
+  "nifty": 25078.65,
+  "nifty_vs_200dma_pct": 4.38,
+  "breadth_pct": 37.32,
+  "vix": 13.39
  },
  "swing": {
   "buy": [],
@@ -18,10 +18,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 346.8,
     "entry_date": "2026-12-14",
-    "close": 343.15,
-    "pnl_pct": -1.05,
+    "close": 335.1,
+    "pnl_pct": -3.37,
     "stop": 323.85,
-    "rank": 107,
+    "rank": 12,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -30,8 +30,8 @@
     "industry": "Healthcare",
     "entry": 1620.3,
     "entry_date": "2026-12-14",
-    "close": 1557.1,
-    "pnl_pct": -3.9,
+    "close": 1534.2,
+    "pnl_pct": -5.31,
     "stop": 1454.1,
     "rank": null,
     "action": "HOLD",
@@ -42,10 +42,10 @@
     "industry": "Oil Gas & Consumable Fuels",
     "entry": 193.52,
     "entry_date": "2026-12-14",
-    "close": 189.69,
-    "pnl_pct": -1.98,
+    "close": 188.79,
+    "pnl_pct": -2.44,
     "stop": 186.22,
-    "rank": 9,
+    "rank": 7,
     "action": "HOLD",
     "sell_reason": null
    },
@@ -54,84 +54,84 @@
     "industry": "Healthcare",
     "entry": 2757.9,
     "entry_date": "2026-12-14",
-    "close": 2828.0,
-    "pnl_pct": 2.54,
+    "close": 2775.0,
+    "pnl_pct": 0.62,
     "stop": 2591.92,
-    "rank": 27,
+    "rank": 10,
     "action": "HOLD",
     "sell_reason": null
    }
   ],
   "top20": [
    {
-    "sym": "PRIVISCL",
+    "sym": "AUROPHARMA",
     "rank": 1,
-    "industry": "Chemicals"
-   },
-   {
-    "sym": "WOCKPHARMA",
-    "rank": 2,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "LALPATHLAB",
-    "rank": 3,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "EMBASSY",
-    "rank": 4,
-    "industry": "Realty"
-   },
-   {
-    "sym": "GRANULES",
-    "rank": 5,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "APOLLOHOSP",
-    "rank": 6,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "GLAND",
-    "rank": 7,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "KIMS",
-    "rank": 8,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "CASTROLIND",
-    "rank": 9,
-    "industry": "Oil Gas & Consumable Fuels"
-   },
-   {
-    "sym": "IPCALAB",
-    "rank": 10,
-    "industry": "Healthcare"
-   },
-   {
-    "sym": "SUNPHARMA",
-    "rank": 11,
     "industry": "Healthcare"
    },
    {
     "sym": "ANANDRATHI",
-    "rank": 12,
+    "rank": 2,
     "industry": "Financial Services"
    },
    {
-    "sym": "AUROPHARMA",
+    "sym": "EMCURE",
+    "rank": 3,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "FORCEMOT",
+    "rank": 4,
+    "industry": "Automobile and Auto Components"
+   },
+   {
+    "sym": "ASTERDM",
+    "rank": 5,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "LT",
+    "rank": 6,
+    "industry": "Construction"
+   },
+   {
+    "sym": "CASTROLIND",
+    "rank": 7,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "PRIVISCL",
+    "rank": 8,
+    "industry": "Chemicals"
+   },
+   {
+    "sym": "PTCIL",
+    "rank": 9,
+    "industry": "Capital Goods"
+   },
+   {
+    "sym": "MANKIND",
+    "rank": 10,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "GLAND",
+    "rank": 11,
+    "industry": "Healthcare"
+   },
+   {
+    "sym": "PETRONET",
+    "rank": 12,
+    "industry": "Oil Gas & Consumable Fuels"
+   },
+   {
+    "sym": "APOLLOHOSP",
     "rank": 13,
     "industry": "Healthcare"
    },
    {
-    "sym": "AJANTPHARM",
+    "sym": "INOXINDIA",
     "rank": 14,
-    "industry": "Healthcare"
+    "industry": "Capital Goods"
    },
    {
     "sym": "ZYDUSLIFE",
@@ -139,27 +139,27 @@
     "industry": "Healthcare"
    },
    {
-    "sym": "LT",
-    "rank": 15,
-    "industry": "Construction"
+    "sym": "CYIENT",
+    "rank": 16,
+    "industry": "Information Technology"
    },
    {
-    "sym": "TORNTPHARM",
+    "sym": "SUNPHARMA",
     "rank": 17,
     "industry": "Healthcare"
    },
    {
-    "sym": "EMCURE",
+    "sym": "EMBASSY",
     "rank": 18,
+    "industry": "Realty"
+   },
+   {
+    "sym": "KIMS",
+    "rank": 19,
     "industry": "Healthcare"
    },
    {
-    "sym": "PTCIL",
-    "rank": 19,
-    "industry": "Capital Goods"
-   },
-   {
-    "sym": "BIOCON",
+    "sym": "GLAXO",
     "rank": 20,
     "industry": "Healthcare"
    }
